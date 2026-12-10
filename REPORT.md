@@ -269,9 +269,9 @@ rótulos nem as notas da primeira rodada (`data/labels/blind/`).
 **Nenhuma está nas células sem detecção de B e C**, que têm peso 192 e 627. Em todas, a causa é a mesma fronteira de
 definição: quadras com marcação de futsal ou basquete além das linhas de tênis, ou um layout de vôlei (~9 × 18 m).
 
-**Adjudicação.** Revi as 6 com recortes a 0,12 m/px e marcações de futsal ou basquete eram visíveis em 5. A sexta é a
+**Adjudicação.** O primeiro rotulador (Claude) reviu as 6 com recortes a 0,12 m/px e marcações de futsal ou basquete eram visíveis em 5. A sexta é a
 quadra de 9 × 18 m. Pela regra de `docs/definicoes.md` (qualquer marcação de futsal ou basquete deixa a quadra de fora),
-adotei o rótulo cego nas 6 e registrei a nota "adjudicado". A estimativa da época foi de 1.398 para 1.345. A versão anterior
+foi adotado o rótulo cego nas 6, com a nota "adjudicado". A estimativa da época foi de 1.398 para 1.345. A versão anterior
 ficou em `labels.pre_adjudication.csv`.
 
 **Leitura.** A primeira rodada tendia a contar poliesportivas com linhas de tênis. O erro foi sistemático (viés de
