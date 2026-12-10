@@ -33,6 +33,9 @@ sampling:                      # fase 2a: células que recebem imagem + detector
   audit:                       # fase 2b: células auditadas (rótulo "verdade")
     with_detection: 30         # por estrato
     without_detection: 30
+    later_rounds:              # mais células SEM detecção, as de maior peso (ver REPORT, seção 4)
+      - {seed: 20261207, without_detection: {B: 45, C: 45}}
+      - {seed: 20261208, without_detection: {B: 150}}
 
 detector:
   weights: yolo11s-obb.pt      # pré-treinado no DOTA v1 (classe "tennis court")

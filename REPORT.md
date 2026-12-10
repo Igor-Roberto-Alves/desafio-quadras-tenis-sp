@@ -60,19 +60,28 @@ dividem em três estratos, pelo que o OSM já sabe:
 
 É uma **amostragem em duas fases**:
 - **Fase 2a:** o detector conta em 3.334 células.
-- **Fase 2b:** dentro de cada estrato h, as células da fase 2a se dividem em "com detecção" e "sem detecção" (d), e um sorteio aleatório simples escolhe até 30 de cada para conferência manual: **154 células na auditoria original**.
+- **Fase 2b (auditoria):** dentro de cada estrato h, as células da fase 2a se dividem em "com detecção" e "sem detecção"
+  (d), e um sorteio aleatório simples escolhe as que são conferidas à mão.
 
-**Auditoria extra.** A incerteza se concentrava nas células sem detecção, que têm os maiores pesos. Acrescentei dois lotes,
-com o tamanho de cada um fixado antes de olhar as imagens (`tools/draw_extra_audit.py`, sorteio aleatório simples entre as
-células ainda não auditadas do mesmo sub-estrato):
+A amostra auditada é uma só, com **394 células** (`data/labels/main/audit_sample.csv`):
 
-| Lote | Células | Motivo |
-|---|---|---|
-| 1 | 45 de B + 45 de C, sem detecção | sub-estratos de maior peso |
-| 2 | 150 de B, sem detecção | B sem detecção respondia por 87% da variância |
+| Estrato | Com detecção: auditadas / total | Sem detecção: auditadas / total |
+|---|---:|---:|
+| A | 30 / 181 | 30 / 153 |
+| B | 30 / 47 | 225 / 1.453 |
+| C | 4 / 4 | 75 / 1.496 |
 
-São **394 células auditadas**. A união continua sendo uma amostra aleatória simples dentro de cada sub-estrato. Ressalva:
-o tamanho do lote 2 foi decidido depois de ver o resultado do lote 1, então a alocação é adaptativa.
+**Como foi sorteada** (`draw_audit` em `src/quadras/sampling.py`, sementes em `configs/default.yaml`). Foram três rodadas:
+
+| Rodada | Células | O que entrou |
+|---|---:|---|
+| 1 | 154 | até 30 de cada grupo (h, d) |
+| 2 | 90 | 45 de B e 45 de C, sem detecção: os grupos de maior peso |
+| 3 | 150 | B sem detecção, que respondia por 87% da variância |
+
+As rodadas 2 e 3 sortearam apenas entre células ainda não auditadas do mesmo grupo, e nenhuma célula foi trocada ou
+descartada. A união é uma amostra aleatória simples em cada grupo. Ressalva: ampliar a amostra foi decidido depois de ver
+que o intervalo estava largo, então a alocação é adaptativa. A seção 7 mostra a estimativa a cada rodada.
 
 Cada tile tem 25 m de borda para não cortar quadras. A regra do centro impede contar a mesma quadra duas vezes.
 
@@ -93,7 +102,7 @@ Cada etapa é um subcomando idempotente (`src/quadras/cli.py`) que grava saídas
 | Detector | `detect.py` | YOLO11s-OBB, score ≥ 0,25 | 782 detecções; 0,66 s/tile em CPU (37 min) |
 | Geometria | `postprocess.py` | pixels → metros; centro no núcleo; área 130–600 m²; proporção 1,6–4 | 543 candidatas (233 fora do núcleo, 6 pequenas) |
 | Verificação | `verify.py` | recorte a 0,12 m/px alinhado à caixa | 524 aprovadas, 19 rejeitadas |
-| Auditoria | `audit.py` | fase 2b, mosaicos e planilha | 154 + 240 células |
+| Auditoria | `audit.py` | fase 2b, mosaicos e planilha | 394 células |
 | Estimativa | `estimate.py` | diferença, expansão, bootstrap | seção 6 |
 | Relatório | `report.py`, `explorer.py` | mapa, figuras, explorador interativo | `outputs/maps/`, `outputs/explorer/` |
 
@@ -172,14 +181,14 @@ O peso de cada quadra perdida depende do sub-estrato:
 Em C sem detecção não encontrei quadra em 75 células. Isso dá variância estimada zero ali, o que **subestima** a incerteza:
 o intervalo não reflete a possibilidade de haver quadras raras nesses 1.496 recortes da fase 2a.
 
-**Como o número mudou com mais auditoria:**
+**Efeito do tamanho da amostra** (rodadas da seção 4):
 
 | Etapa | Células | Estimativa | IC 95% |
 |---|---:|---:|---:|
-| Auditoria original, após adjudicação | 154 | 1.345 | [845, 2.200] |
-| Após a revisão dos rótulos (4 mudanças) | 154 | 1.321 | [829, 2.178] |
-| + lote 1 | 244 | 1.167 | [868, 1.571] |
-| + lote 2 | 394 | **1.039** | **[859, 1.246]** |
+| Rodada 1, após adjudicação | 154 | 1.345 | [845, 2.200] |
+| Rodada 1, após a revisão dos rótulos (4 mudanças) | 154 | 1.321 | [829, 2.178] |
+| Rodadas 1 e 2 | 244 | 1.167 | [868, 1.571] |
+| **Rodadas 1 a 3 (amostra usada)** | 394 | **1.039** | **[859, 1.246]** |
 
 Cada valor está dentro do intervalo do anterior. A queda vem de achar menos quadras nas células sem detecção do que a
 primeira amostra pequena sugeria.
@@ -258,9 +267,9 @@ estimativa principal continua a de 0,25, escolhida antes deste resultado.
 
 ## 9. Qualidade dos rótulos
 
-- **Todos os rótulos foram feitos por um assistente de IA (Claude)** e ainda não foram validados por uma pessoa. A coluna `labeler` distingue a auditoria original (`claude`, 154) dos lotes extras (`claude-extra`, 240).
-- A auditoria original teve revisão das células de maior peso, uma segunda rotulagem cega de 30 células (seção 9.1) e uma segunda passada de revisão, que mudou 4 rótulos, todos removendo quadras. 43 células estão marcadas como incertas.
-- **Os lotes extras tiveram uma passada só**, com ampliação dos casos suspeitos e sem segundo rotulador. Quadra não vista aqui baixa a estimativa e estreita o IC por engano.
+- **Todos os rótulos foram feitos por um assistente de IA (Claude)** e ainda não foram validados por uma pessoa. A coluna `labeler` distingue as células da rodada 1 (`claude`, 154) das rodadas 2 e 3 (`claude-extra`, 240).
+- A rodada 1 teve revisão das células de maior peso, uma segunda rotulagem cega de 30 células (seção 9.1) e uma segunda passada de revisão, que mudou 4 rótulos, todos removendo quadras. 43 células estão marcadas como incertas.
+- **As rodadas 2 e 3 tiveram uma passada só**, com ampliação dos casos suspeitos e sem segundo rotulador. Quadra não vista aqui baixa a estimativa e estreita o IC por engano.
 - A conferência humana é o passo pendente mais importante.
 
 ### 9.1 Concordância entre rotuladores
@@ -288,7 +297,7 @@ ficou em `labels.pre_adjudication.csv`.
 
 **Leitura.** A primeira rodada tendia a contar poliesportivas com linhas de tênis. O erro foi sistemático (viés de
 +0,23 por célula na amostra de 30) e não aleatório, e a adjudicação o corrige onde foi observado. Nas outras células da
-auditoria original pode haver o mesmo viés. A revisão humana deve começar pelas células incertas, procurando poliesportivas.
+rodada 1 da auditoria pode haver o mesmo viés. A revisão humana deve começar pelas células incertas, procurando poliesportivas.
 
 ## 10. Limitações
 

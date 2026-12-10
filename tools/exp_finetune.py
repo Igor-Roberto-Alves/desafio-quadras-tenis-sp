@@ -200,7 +200,7 @@ def report():
         f"validação: **{au['audited_in_dataset']}** (conferido de novo neste report; o build também faz `assert`).",
         f"- O recorte de 300 m de uma célula vizinha inclui 25 m da célula auditada; nesses "
         f"**{au['tiles_with_audited_margin_masked']}** recortes a parte do núcleo auditado foi pintada de cinza "
-        "(114,114,114) e nenhum rótulo foi tirado dali. Assim o detector não viu nenhum pixel do núcleo das 154 células da auditoria original. As 240 células extras foram sorteadas fora do manifesto de treino, então nenhuma delas foi imagem de treino (a borda de 25 m de um recorte vizinho pode tocá-las).",
+        "(114,114,114) e nenhum rótulo foi tirado dali. Assim o detector não viu nenhum pixel do núcleo das 154 células da 1ª rodada do sorteio. As 240 das rodadas 2 e 3 foram sorteadas fora do manifesto de treino, então nenhuma delas foi imagem de treino (a borda de 25 m de um recorte vizinho pode tocá-las).",
         "- O verificador recalibra os limiares nas positivas fracas do OSM (todas as candidatas, inclusive as das "
         "células auditadas, como no run principal) — isso não usa a auditoria. Mas as células do estrato A usadas "
         "no treino têm os polígonos OSM como rótulo: `osm_recall_A`/`eval_vs_osm` ficam **otimistas** para o modelo "

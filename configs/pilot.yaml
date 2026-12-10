@@ -6,6 +6,6 @@ area:
   bbox_metric: [325000, 7387000, 331000, 7393000]
 sampling:
   n_per_stratum: {A: all, B: 60, C: 30}
-  audit: {with_detection: 10, without_detection: 10}
+  audit: {with_detection: 10, without_detection: 10, later_rounds: []}
 estimation:
   bootstrap: 300

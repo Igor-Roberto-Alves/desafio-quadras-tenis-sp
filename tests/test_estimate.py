@@ -53,6 +53,17 @@ def test_phase_sampling_sizes():
     assert len(a) == a.groupby(["stratum", "has_det"]).m_hd.first().sum()
 
 
+def test_audit_draw_is_a_single_table_with_all_rounds():
+    from quadras.sampling import audit_table, draw_audit
+    s = pd.DataFrame({"cell_id": range(100), "stratum": "B", "y_pred": [1] * 10 + [0] * 90})
+    au = {"with_detection": 3, "without_detection": 4, "later_rounds": [{"seed": 1, "without_detection": {"B": 20}}]}
+    d = draw_audit(s, au, 0)
+    assert d.cell_id.is_unique and d.rodada.value_counts().to_dict() == {2: 20, 1: 7}
+    a = audit_table(s, d)
+    assert a.groupby("has_det").m_hd.first().to_dict() == {0: 24, 1: 3}
+    assert a.groupby("has_det").n_hd.first().to_dict() == {0: 90, 1: 10}
+
+
 def test_frozen_design_keeps_substrata_when_model_changes():
     s, a = _toy()
     s = s.assign(d_design=(s.y_pred > 0).astype(int))

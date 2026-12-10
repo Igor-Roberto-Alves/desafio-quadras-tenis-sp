@@ -36,14 +36,36 @@ def phase2b(s: pd.DataFrame, with_det: int, without_det: int, seed: int) -> pd.D
     return pd.concat(parts).reset_index(drop=True)
 
 
-def add_extra_audit(s: pd.DataFrame, a: pd.DataFrame, extra: pd.DataFrame) -> pd.DataFrame:
-    """Anexa à amostra de auditoria `a` as células sorteadas depois entre as SEM detecção (AAS entre as
-    não auditadas de cada estrato; a união continua sendo AAS do sub-estrato). Atualiza m_hd."""
-    x = s[s.cell_id.isin(extra.cell_id) & ~s.cell_id.isin(a.cell_id)]
-    if len(x) != len(extra) or (x.y_pred > 0).any():
-        raise ValueError("audit_extra.csv não bate com a amostra: células ausentes, repetidas ou com detecção")
-    n_hd = s.assign(has_det=(s.y_pred > 0).astype(int)).groupby(["stratum", "has_det"]).size()
-    x = x.assign(has_det=0, n_hd=[int(n_hd.loc[(h, 0)]) for h in x.stratum], m_hd=0)
-    out = pd.concat([a, x[a.columns]], ignore_index=True)
-    out["m_hd"] = out.groupby(["stratum", "has_det"]).cell_id.transform("size")
-    return out
+def audit_table(s: pd.DataFrame, chosen: pd.DataFrame) -> pd.DataFrame:
+    """Tabela da amostra de auditoria a partir das células escolhidas (`cell_id`, `rodada`).
+    n_hd = tamanho do sub-estrato na fase 2a; m_hd = células auditadas nele."""
+    s = s.assign(has_det=_det(s))
+    s["n_hd"] = s.groupby(["stratum", "has_det"]).cell_id.transform("size")
+    a = chosen[["cell_id", "rodada"]].merge(s, on="cell_id", how="left")
+    if a.has_det.isna().any() or a.cell_id.duplicated().any():
+        raise ValueError("amostra de auditoria não bate com a fase 2a: células ausentes ou repetidas")
+    a["m_hd"] = a.groupby(["stratum", "has_det"]).cell_id.transform("size")
+    return a[[*s.columns.drop("n_hd"), "n_hd", "m_hd"]]
+
+
+def draw_audit(s: pd.DataFrame, au: dict, seed: int, excluded=()) -> pd.DataFrame:
+    """Sorteio da auditoria (`cell_id`, `stratum`, `rodada`). A rodada 1 sorteia em todos os sub-estratos
+    (h, d); as de `later_rounds` acrescentam células SEM detecção, entre as ainda não auditadas (a união
+    continua sendo amostra aleatória simples do sub-estrato). `excluded` fica fora das rodadas seguintes."""
+    s = s.assign(has_det=_det(s))
+    first = phase2b(s.assign(y_pred=s.has_det), au["with_detection"], au["without_detection"], seed)
+    parts = [first[["cell_id", "stratum"]].assign(rodada=1)]
+    used = set(first.cell_id) | set(excluded)
+    for k, r in enumerate(au.get("later_rounds", []), start=2):
+        rng = np.random.default_rng(r["seed"])
+        for h, n in r["without_detection"].items():
+            pool = s[(s.stratum == h) & (s.has_det == 0) & ~s.cell_id.isin(used)].sort_values("cell_id")
+            pick = pool.iloc[np.sort(rng.choice(len(pool), min(n, len(pool)), replace=False))]
+            used |= set(pick.cell_id)
+            parts.append(pick[["cell_id", "stratum"]].assign(rodada=k))
+    return pd.concat(parts, ignore_index=True)
+
+
+def _det(s: pd.DataFrame) -> pd.Series:
+    """Sub-estrato d: o do desenho congelado, se houver; senão, a detecção atual."""
+    return s["d_design"].astype(int) if "d_design" in s else (s["y_pred"] > 0).astype(int)

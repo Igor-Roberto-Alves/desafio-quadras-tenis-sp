@@ -286,14 +286,19 @@ def _verify_embed(c: Ctx, g, f, cand_idx, paths, bounds, filt):
 def step_audit(c: Ctx):
     import geopandas as gpd
     from .audit import label_template, make_mosaics
-    from .sampling import add_extra_audit, phase2b
+    from .sampling import audit_table, draw_audit
     s = pd.read_csv(c.interim / "sample_with_pred.csv")
-    au = c.cfg["sampling"]["audit"]
-    a = phase2b(s, au["with_detection"], au["without_detection"], c.cfg["seed"])
-    xf = c.labels / "audit_extra.csv"    # auditoria extra sem detecção (tools/draw_extra_audit.py)
-    if xf.exists():
-        a = add_extra_audit(s, a, pd.read_csv(xf))
-        c.log.log("audit_extra", cells=len(a))
+    dfile = c.labels / "design_phase2a.csv"      # sub-estrato d congelado no primeiro sorteio
+    if dfile.exists():
+        s = s.merge(pd.read_csv(dfile)[["cell_id", "d_design"]], on="cell_id", how="left")
+    f = c.labels / "audit_sample.csv"            # a amostra auditada; sorteada uma vez e versionada
+    if not f.exists():
+        man = Path("data/finetune/manifest.csv")  # células de treino não entram nas rodadas seguintes
+        used = pd.read_csv(man).cell_id if man.exists() and c.cfg["run_name"] == "main" else []
+        c.labels.mkdir(parents=True, exist_ok=True)
+        draw_audit(s, c.cfg["sampling"]["audit"], c.cfg["seed"], used).to_csv(f, index=False)
+        c.log.log("audit_draw", file=str(f))
+    a = audit_table(s, pd.read_csv(f)).drop(columns="d_design", errors="ignore")
     a.to_csv(c.interim / "sample_phase2b.csv", index=False)
     dets = gpd.read_file(c.interim / "detections.gpkg")
     c.labels.mkdir(parents=True, exist_ok=True)
