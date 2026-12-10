@@ -145,7 +145,7 @@ Cada um responde a uma dúvida sobre o método. Nenhum entra no número final.
 | `make experiments-finetune` | Treinar o detector com quadras de São Paulo melhora? | monta o conjunto de treino, treina 5 épocas e avalia | [não](outputs/experiments/RESULTS_finetune.md): acha mais, mas inventa demais |
 | `make census-finetune` | O mesmo, na cidade inteira | censo com o modelo ajustado | não foi rodado, porque o modelo foi rejeitado |
 | `make reproduce` | tudo de uma vez | rodada principal, experimentos e censos, em sequência | todas as saídas |
-| `make reestimate` | mudei um rótulo | recalcula as estimativas sem detectar de novo | tabelas atualizadas |
+| `make reestimate` | mudei um rótulo e já rodei o pipeline aqui | recalcula todas as rodadas sem detectar de novo (usa arquivos que o `make all` gera e que não vão para o Git) | tabelas atualizadas |
 
 | Tentativa (mesma amostra, mesmos rótulos) | Revocação | Precisão | IC 95% | Decisão |
 |---|---:|---:|---|---|

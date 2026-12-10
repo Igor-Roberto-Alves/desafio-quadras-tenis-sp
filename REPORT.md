@@ -297,7 +297,7 @@ ficou em `labels.pre_adjudication.csv`.
 
 **Leitura.** A primeira rodada tendia a contar poliesportivas com linhas de tênis. O erro foi sistemático (viés de
 +0,23 por célula na amostra de 30) e não aleatório, e a adjudicação o corrige onde foi observado. Nas outras células da
-rodada 1 da auditoria pode haver o mesmo viés. A revisão humana deve começar pelas células incertas, procurando poliesportivas.
+rodada 1 pode haver o mesmo viés. A revisão humana deve começar pelas células incertas, procurando poliesportivas.
 
 ## 10. Limitações
 
@@ -311,10 +311,11 @@ rodada 1 da auditoria pode haver o mesmo viés. A revisão humana deve começar 
 
 ## 11. Reprodutibilidade
 
+- A amostra auditada está em `data/labels/main/audit_sample.csv`. Se o arquivo for apagado, `make audit` a sorteia de novo com as mesmas sementes.
 - Semente 20261205, configuração versionada em `configs/` (herança via `base:`) e ambiente fixado em `uv.lock`.
 - `make all`: setup, pesos, fase 1 e fase 2 de ponta a ponta, já com os 394 rótulos. Cerca de 1 h 15 em CPU livre (19 min de download, 37 min de detecção). Uma execução limpa, do zero numa pasta nova e com a máquina ocupada, levou 2 h 39 e reproduziu a estimativa da época com diferença de uma quadra (uma caixa no limiar do verificador).
 - `make reproduce`: tudo, ou seja, `make all`, experimentos 8.1 e 8.2 e os censos. Leva a maior parte de um dia em CPU.
-- `make reestimate`: recalcula todas as estimativas depois de mudar rótulos.
+- `make reestimate`: recalcula todas as estimativas depois de mudar rótulos. Precisa dos arquivos locais gerados por `make all`.
 - `make summary`: reúne os resultados de todas as rodadas em `outputs/SUMMARY.md`.
 - `make test`: testes unitários do estimador, do desenho congelado, da geometria e do verificador.
 - Saídas: `outputs/tables/`, `outputs/figures/`, `outputs/maps/quadras.html`, `outputs/explorer/index.html`.
