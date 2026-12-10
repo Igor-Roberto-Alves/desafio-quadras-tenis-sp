@@ -1,0 +1,4 @@
+{"ts": "2026-12-10T14:57:57", "stage": "start", "step": "postprocess", "config": "configs/census_conf005.yaml", "run": "census", "seed": 20261205}
+{"ts": "2026-12-10T14:57:57", "stage": "min_score", "min_score": 0.05, "kept": 2073}
+{"ts": "2026-12-10T14:57:58", "stage": "postprocess", "raw": 2073, "in_core": 1239, "in_city": 2070, "ok_geom": 1599, "kept": 1091, "kept_match_osm": 434}
+{"ts": "2026-12-10T14:57:59", "stage": "eval_vs_osm", "osm_polygons_in_A_sample": 656, "osm_polygons_hit_by_detection": 423, "recall_vs_osm": 0.645}

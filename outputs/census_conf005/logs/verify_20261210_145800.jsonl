@@ -1,0 +1,6 @@
+{"ts": "2026-12-10T14:58:00", "stage": "start", "step": "verify", "config": "configs/census_conf005.yaml", "run": "census", "seed": 20261205}
+{"ts": "2026-12-10T14:58:00", "stage": "zoom_plan", "total": 1091, "cached": 941, "todo": 150, "res_m": 0.12}
+{"ts": "2026-12-10T14:58:50", "stage": "zoom_done", "ok": 150, "fail": 0, "bytes": 5508801, "seconds": 50.0}
+{"ts": "2026-12-10T14:58:50", "stage": "zoom_download", "seconds": 50.067, "n": 1091}
+{"ts": "2026-12-10T15:02:37", "stage": "verify_features", "seconds": 226.208, "n": 1091}
+{"ts": "2026-12-10T15:02:37", "stage": "verify", "mode": "filter", "candidates": 1091, "passed": 1025, "rejected": 66, "osm_pos": 395, "osm_pos_rejected": 5, "y_pred_geom": 1091, "y_pred": 1025, "t_line": 0.246, "t_grad": 0.242, "t_pal": 26.4, "reason_linhas": 995, "reason_poliesportiva?": 59, "reason_geometria+cor": 30, "reason_sem_geometria": 4, "reason_vegetacao?": 2, "reason_cor_estranha": 1}

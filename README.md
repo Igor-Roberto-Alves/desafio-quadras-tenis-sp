@@ -108,6 +108,10 @@ intervalo mais largo. O intervalo vem de um bootstrap com 2.000 reamostragens.
 **Detector, medido na auditoria:** precisão 0,85 (das quadras que ele aponta, quantas são reais) e revocação 0,67
 (das quadras reais, quantas ele encontra).
 
+**Se o limiar mudar.** No município inteiro, com confiança 0,05 o detector conta 1.025 e a estimativa vai a
+1.131 [972, 1.306]. A principal continua a de 0,25. A diferença vem em boa parte de caixas em regiões onde a auditoria
+quase não tem amostra (REPORT, seção 8.3).
+
 **A amostra previu o censo.** Antes de rodar o município inteiro, a amostra de 3.334 células previa 798 detecções.
 O censo contou 808.
 

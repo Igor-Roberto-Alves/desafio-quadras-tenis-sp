@@ -1,0 +1,2 @@
+{"ts": "2026-12-10T15:02:47", "stage": "start", "step": "report", "config": "configs/census_conf005.yaml", "run": "census", "seed": 20261205}
+{"ts": "2026-12-10T15:02:49", "stage": "report", "map": "outputs/census_conf005/maps/quadras.html"}

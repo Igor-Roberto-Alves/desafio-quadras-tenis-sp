@@ -1,0 +1,5 @@
+{
+  "osm_polygons_in_A_sample": 656,
+  "osm_polygons_hit_by_detection": 423,
+  "recall_vs_osm": 0.645
+}

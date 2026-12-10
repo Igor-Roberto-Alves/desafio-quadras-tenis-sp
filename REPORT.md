@@ -244,6 +244,18 @@ incerteza vem da correção. As 3.334 células da amostra mantêm o d do sorteio
 - **Ponto fraco:** a correção de C com detecção (−58) vem de só 4 células auditadas, extrapoladas para 77. Nas 18.786 células de C sem detecção, a auditoria viu 75 e não achou quadra.
 - Mapa de todas as detecções: [outputs/census/maps/quadras.html](outputs/census/maps/quadras.html).
 
+**Sensibilidade ao limiar no município inteiro** (`make census-conf005`):
+
+| Limiar | Contado pelo detector | Estimativa [IC 95%] | Revocação | Precisão | A | B | C |
+|---|---:|---|---:|---:|---:|---:|---:|
+| **0,25 (principal)** | 808 | 1.031 [884, 1.213] | 0,67 | 0,85 | 579 | 411 | 41 |
+| 0,05 | 1.025 | 1.131 [972, 1.306] | 0,72 | 0,80 | 582 | 446 | 103 |
+
+Os intervalos se sobrepõem, mas a diferença de 100 quadras é maior do que a vista na amostra (1.039 para 1.093). Mais da
+metade dela está no estrato C. Com limiar 0,05 aparecem caixas novas em células de C sem detecção, e as 75 células
+auditadas ali não têm nenhuma delas. Por isso a correção não as alcança e o intervalo não reflete essa dúvida. A
+estimativa principal continua a de 0,25, escolhida antes deste resultado.
+
 ## 9. Qualidade dos rótulos
 
 - **Todos os rótulos foram feitos por um assistente de IA (Claude)** e ainda não foram validados por uma pessoa. A coluna `labeler` distingue a auditoria original (`claude`, 154) dos lotes extras (`claude-extra`, 240).

@@ -20,3 +20,4 @@ Rótulos: `data/labels/main/labels.csv` (md5 `c974f1f74884caa04767811a6951e60c`)
 | finetune | amostra | ajustado CPU | 0.25 | geometria+cor | 1454.8 | 990.6 | 356.5 | 1465.3 | 1108.8 | 0.777 | 0.535 | 0.188 |
 | finetune_conf010 | amostra | ajustado CPU | 0.1 | geometria+cor | 2768.7 | 900.7 | -44.8 | 1672.4 | 1717.2 | 0.831 | 0.294 | 0.34 |
 | censo | censo | zero-shot | 0.25 | geometria+cor | 808.0 | 1030.9 | 883.7 | 1212.9 | 329.2 | 0.673 | 0.854 | 0.15 |
+| censo_conf005 | censo | zero-shot | 0.05 | geometria+cor | 1025.0 | 1131.1 | 971.8 | 1305.9 | 334.1 | 0.719 | 0.799 | 0.15 |
