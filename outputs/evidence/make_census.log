@@ -1,0 +1,166 @@
+qui. 10 dez 2026 10:15:59 -03
+make grid sample download detect postprocess verify estimate_census report CONFIG=configs/census.yaml
+make[1]: Entrando no diretório '.'
+uv run python -m quadras.cli --config configs/census.yaml grid         # 2  células 250 m + estratos A/B/C
+[start] step=grid, config=configs/census.yaml, run=census, seed=20261205
+[make_cells] seconds=3.458
+[grid] cells=25142, N_A=334, N_B=5945, N_C=18863, osm_A=663, osm_B=0, osm_C=0
+uv run python -m quadras.cli --config configs/census.yaml sample       # 2  fase 2a: células que recebem imagem
+[start] step=sample, config=configs/census.yaml, run=census, seed=20261205
+[sample_phase2a] n=25142, n_A=334, n_B=5945, n_C=18863
+uv run python -m quadras.cli --config configs/census.yaml download     # 3  ortofotos GeoSampa (cache + retomada)
+[start] step=download, config=configs/census.yaml, run=census, seed=20261205
+[download_plan] total=25142, cached=25142, todo=0
+[download_done] ok=0, fail=0, bytes=0, cached=25142, seconds=0.0
+uv run python -m quadras.cli --config configs/census.yaml detect       # 5  YOLO OBB zero-shot
+[start] step=detect, config=configs/census.yaml, run=census, seed=20261205
+[detector] weights=yolo11s-obb.pt, classes=15
+[detect_resume] done=12500, todo=12642
+[detect_progress] done=200, of=500, elapsed_s=88.0, s_per_tile=0.44
+[detect_progress] done=400, of=500, elapsed_s=194.3, s_per_tile=0.486
+[detect_progress] done=500, of=500, elapsed_s=258.8, s_per_tile=0.518
+[detect_checkpoint] done=13000, of=25142
+[detect_progress] done=200, of=500, elapsed_s=174.5, s_per_tile=0.873
+[detect_progress] done=400, of=500, elapsed_s=333.4, s_per_tile=0.833
+[detect_progress] done=500, of=500, elapsed_s=407.3, s_per_tile=0.815
+[detect_checkpoint] done=13500, of=25142
+[detect_progress] done=200, of=500, elapsed_s=144.8, s_per_tile=0.724
+[detect_progress] done=400, of=500, elapsed_s=350.2, s_per_tile=0.876
+[detect_progress] done=500, of=500, elapsed_s=451.2, s_per_tile=0.902
+[detect_checkpoint] done=14000, of=25142
+[detect_progress] done=200, of=500, elapsed_s=163.2, s_per_tile=0.816
+[detect_progress] done=400, of=500, elapsed_s=247.9, s_per_tile=0.62
+[detect_progress] done=500, of=500, elapsed_s=305.5, s_per_tile=0.611
+[detect_checkpoint] done=14500, of=25142
+[detect_progress] done=200, of=500, elapsed_s=88.4, s_per_tile=0.442
+[detect_progress] done=400, of=500, elapsed_s=173.5, s_per_tile=0.434
+[detect_progress] done=500, of=500, elapsed_s=215.4, s_per_tile=0.431
+[detect_checkpoint] done=15000, of=25142
+[detect_progress] done=200, of=500, elapsed_s=83.4, s_per_tile=0.417
+[detect_progress] done=400, of=500, elapsed_s=171.7, s_per_tile=0.429
+[detect_progress] done=500, of=500, elapsed_s=214.0, s_per_tile=0.428
+[detect_checkpoint] done=15500, of=25142
+[detect_progress] done=200, of=500, elapsed_s=87.0, s_per_tile=0.435
+[detect_progress] done=400, of=500, elapsed_s=168.9, s_per_tile=0.422
+[detect_progress] done=500, of=500, elapsed_s=208.8, s_per_tile=0.418
+[detect_checkpoint] done=16000, of=25142
+[detect_progress] done=200, of=500, elapsed_s=77.0, s_per_tile=0.385
+[detect_progress] done=400, of=500, elapsed_s=153.3, s_per_tile=0.383
+[detect_progress] done=500, of=500, elapsed_s=191.0, s_per_tile=0.382
+[detect_checkpoint] done=16500, of=25142
+[detect_progress] done=200, of=500, elapsed_s=75.0, s_per_tile=0.375
+[detect_progress] done=400, of=500, elapsed_s=149.9, s_per_tile=0.375
+[detect_progress] done=500, of=500, elapsed_s=187.6, s_per_tile=0.375
+[detect_checkpoint] done=17000, of=25142
+[detect_progress] done=200, of=500, elapsed_s=75.3, s_per_tile=0.376
+[detect_progress] done=400, of=500, elapsed_s=150.5, s_per_tile=0.376
+[detect_progress] done=500, of=500, elapsed_s=188.7, s_per_tile=0.377
+[detect_checkpoint] done=17500, of=25142
+[detect_progress] done=200, of=500, elapsed_s=75.2, s_per_tile=0.376
+[detect_progress] done=400, of=500, elapsed_s=150.3, s_per_tile=0.376
+[detect_progress] done=500, of=500, elapsed_s=188.2, s_per_tile=0.376
+[detect_checkpoint] done=18000, of=25142
+[detect_progress] done=200, of=500, elapsed_s=75.4, s_per_tile=0.377
+[detect_progress] done=400, of=500, elapsed_s=150.7, s_per_tile=0.377
+[detect_progress] done=500, of=500, elapsed_s=189.2, s_per_tile=0.378
+[detect_checkpoint] done=18500, of=25142
+[detect_progress] done=200, of=500, elapsed_s=75.5, s_per_tile=0.378
+[detect_progress] done=400, of=500, elapsed_s=151.1, s_per_tile=0.378
+[detect_progress] done=500, of=500, elapsed_s=188.6, s_per_tile=0.377
+[detect_checkpoint] done=19000, of=25142
+[detect_progress] done=200, of=500, elapsed_s=75.2, s_per_tile=0.376
+[detect_progress] done=400, of=500, elapsed_s=150.5, s_per_tile=0.376
+[detect_progress] done=500, of=500, elapsed_s=188.2, s_per_tile=0.376
+[detect_checkpoint] done=19500, of=25142
+[detect_progress] done=200, of=500, elapsed_s=75.1, s_per_tile=0.375
+[detect_progress] done=400, of=500, elapsed_s=150.2, s_per_tile=0.375
+[detect_progress] done=500, of=500, elapsed_s=187.6, s_per_tile=0.375
+[detect_checkpoint] done=20000, of=25142
+[detect_progress] done=200, of=500, elapsed_s=75.3, s_per_tile=0.377
+[detect_progress] done=400, of=500, elapsed_s=150.1, s_per_tile=0.375
+[detect_progress] done=500, of=500, elapsed_s=187.6, s_per_tile=0.375
+[detect_checkpoint] done=20500, of=25142
+[detect_progress] done=200, of=500, elapsed_s=75.7, s_per_tile=0.379
+[detect_progress] done=400, of=500, elapsed_s=150.9, s_per_tile=0.377
+[detect_progress] done=500, of=500, elapsed_s=188.5, s_per_tile=0.377
+[detect_checkpoint] done=21000, of=25142
+[detect_progress] done=200, of=500, elapsed_s=75.2, s_per_tile=0.376
+[detect_progress] done=400, of=500, elapsed_s=150.1, s_per_tile=0.375
+[detect_progress] done=500, of=500, elapsed_s=187.6, s_per_tile=0.375
+[detect_checkpoint] done=21500, of=25142
+[detect_progress] done=200, of=500, elapsed_s=74.9, s_per_tile=0.375
+[detect_progress] done=400, of=500, elapsed_s=149.4, s_per_tile=0.373
+[detect_progress] done=500, of=500, elapsed_s=186.7, s_per_tile=0.373
+[detect_checkpoint] done=22000, of=25142
+[detect_progress] done=200, of=500, elapsed_s=74.4, s_per_tile=0.372
+[detect_progress] done=400, of=500, elapsed_s=148.7, s_per_tile=0.372
+[detect_progress] done=500, of=500, elapsed_s=185.5, s_per_tile=0.371
+[detect_checkpoint] done=22500, of=25142
+[detect_progress] done=200, of=500, elapsed_s=75.0, s_per_tile=0.375
+[detect_progress] done=400, of=500, elapsed_s=150.2, s_per_tile=0.375
+[detect_progress] done=500, of=500, elapsed_s=187.7, s_per_tile=0.375
+[detect_checkpoint] done=23000, of=25142
+[detect_progress] done=200, of=500, elapsed_s=75.0, s_per_tile=0.375
+[detect_progress] done=400, of=500, elapsed_s=149.9, s_per_tile=0.375
+[detect_progress] done=500, of=500, elapsed_s=186.9, s_per_tile=0.374
+[detect_checkpoint] done=23500, of=25142
+[detect_progress] done=200, of=500, elapsed_s=74.7, s_per_tile=0.374
+[detect_progress] done=400, of=500, elapsed_s=149.2, s_per_tile=0.373
+[detect_progress] done=500, of=500, elapsed_s=186.7, s_per_tile=0.373
+[detect_checkpoint] done=24000, of=25142
+[detect_progress] done=200, of=500, elapsed_s=75.0, s_per_tile=0.375
+[detect_progress] done=400, of=500, elapsed_s=149.5, s_per_tile=0.374
+[detect_progress] done=500, of=500, elapsed_s=187.3, s_per_tile=0.375
+[detect_checkpoint] done=24500, of=25142
+[detect_progress] done=200, of=500, elapsed_s=74.6, s_per_tile=0.373
+[detect_progress] done=400, of=500, elapsed_s=149.1, s_per_tile=0.373
+[detect_progress] done=500, of=500, elapsed_s=186.7, s_per_tile=0.373
+[detect_checkpoint] done=25000, of=25142
+[detect_progress] done=142, of=142, elapsed_s=53.3, s_per_tile=0.376
+[detect_checkpoint] done=25142, of=25142
+[detect_all] seconds=5494.642, tiles=12642
+[detections_raw] n=2073
+uv run python -m quadras.cli --config configs/census.yaml postprocess  # 6  metros, centróide na célula, filtros, avaliação vs OSM
+[start] step=postprocess, config=configs/census.yaml, run=census, seed=20261205
+[min_score] min_score=0.25, kept=1418
+[postprocess] raw=1418, in_core=894, in_city=1417, ok_geom=1249, kept=857, kept_match_osm=400
+[eval_vs_osm] osm_polygons_in_A_sample=656, osm_polygons_hit_by_detection=392, recall_vs_osm=0.598
+uv run python -m quadras.cli --config configs/census.yaml verify       # 6b recorte ampliado: gradiente/planta das linhas + paleta de cor
+[start] step=verify, config=configs/census.yaml, run=census, seed=20261205
+[zoom_plan] total=857, cached=548, todo=309, res_m=0.12
+[zoom_progress] done=200, of=309, elapsed_s=66.8
+[zoom_done] ok=309, fail=0, bytes=11212759, seconds=115.6
+[zoom_download] seconds=115.582, n=857
+[verify_features] seconds=98.352, n=857
+[verify] mode=filter, candidates=857, passed=808, rejected=49, osm_pos=363, osm_pos_rejected=4, y_pred_geom=857, y_pred=808, t_line=0.266, t_grad=0.253, t_pal=21.8, reason_linhas=786, reason_poliesportiva?=39, reason_geometria+cor=22, reason_sem_geometria=5, reason_cor_estranha=3, reason_vegetacao?=2
+uv run python -m quadras.cli --config configs/census.yaml estimate_census
+[start] step=estimate_census, config=configs/census.yaml, run=census, seed=20261205
+[design_population_created] file=data/labels/main/design_census.csv, cells=25142, overlap=3334, mismatches_vs_phase2a=0
+[estimate_census] estimate_difference=1030.9, ci95_difference_bootstrap=[883.7, 1212.9], ci95_difference_analytic=[875.6, 1186.1], estimate_expansion=1053.1, ci95_expansion_bootstrap=[838.8, 1294.7], detector_census_count=808, cells=25142, osm_total_municipio=663, bootstrap_B=2000, weights=yolo11s-obb.pt, conf=0.05, cell_mae=0.14974619289340102, cell_bias_mean=0.08375634517766498, recall_count_weighted=0.6733830893012009, precision_count_weighted=0.8541261015316056, exact_cells_share=0.883248730964467
+uv run python -m quadras.cli --config configs/census.yaml report       # 9  mapa + figuras
+.venv/lib/python3.12/site-packages/folium/raster_layers.py:129: UserWarning: CartoDB tiles now require an API key. Please provide one to continue using the tiles. You can request the key at https://carto.com/basemaps/apikey/.
+  tiles = tiles.build_url(fill_subdomain=False, scale_factor="{r}")  # type: ignore
+src/quadras/report.py:23: UserWarning: Geometry is in a geographic CRS. Results from 'centroid' are likely incorrect. Use 'GeoSeries.to_crs()' to re-project geometries to a projected CRS before this operation.
+
+  o["geometry"] = o.geometry.centroid
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "src/quadras/cli.py", line 454, in <module>
+    main()
+  File "src/quadras/cli.py", line 450, in main
+    globals()[f"step_{args.step}"](c)
+  File "src/quadras/cli.py", line 430, in step_report
+    figures(dets, c.osm(), boot, pe, c.out / "figures")
+  File "src/quadras/report.py", line 66, in figures
+    ax.axvline(pe[k], color="k", lw=0.6)
+  File ".venv/lib/python3.12/site-packages/matplotlib/axes/_axes.py", line 903, in axvline
+    scalex = (xx < xmin) or (xx > xmax)
+              ^^^^^^^^^
+TypeError: '>' not supported between instances of 'float' and 'NoneType'
+[start] step=report, config=configs/census.yaml, run=census, seed=20261205
+make[1]: *** [Makefile:19: report] Error 1
+make[1]: Saindo do diretório '.'
+make: *** [Makefile:24: census] Error 2
+EXIT=2
+qui. 10 dez 2026 11:51:27 -03

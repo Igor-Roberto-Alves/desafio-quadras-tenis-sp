@@ -1,0 +1,2 @@
+{"ts": "2026-12-10T20:19:13", "stage": "start", "step": "audit", "config": "configs/default.yaml", "run": "main", "seed": 20261205}
+{"ts": "2026-12-10T20:20:00", "stage": "audit", "cells": 394, "mosaics": 99, "labels": "data/labels/main/labels.csv"}

@@ -1,0 +1,8 @@
+{"ts": "2026-12-09T11:36:55", "stage": "start", "step": "verify", "config": "configs/default.yaml", "run": "main", "seed": 20261205}
+{"ts": "2026-12-09T11:36:56", "stage": "zoom_plan", "total": 543, "cached": 102, "todo": 441, "res_m": 0.12}
+{"ts": "2026-12-09T11:38:05", "stage": "zoom_progress", "done": 200, "of": 441, "elapsed_s": 69.1}
+{"ts": "2026-12-09T11:39:11", "stage": "zoom_progress", "done": 400, "of": 441, "elapsed_s": 135.9}
+{"ts": "2026-12-09T11:39:25", "stage": "zoom_done", "ok": 441, "fail": 0, "bytes": 14771324, "seconds": 149.6}
+{"ts": "2026-12-09T11:39:25", "stage": "zoom_download", "seconds": 149.612, "n": 543}
+{"ts": "2026-12-09T11:40:18", "stage": "verify_features", "seconds": 52.684, "n": 543}
+{"ts": "2026-12-09T11:40:18", "stage": "verify", "mode": "filter", "candidates": 543, "passed": 537, "rejected": 6, "osm_pos": 362, "osm_pos_rejected": 2, "y_pred_geom": 543, "y_pred": 537, "t_line": 0.266, "t_grad": 0.253, "t_pal": 23.7, "reason_linhas": 518, "reason_geometria+cor": 19, "reason_sem_geometria": 2, "reason_cor_estranha": 2, "reason_vegetacao?": 2}

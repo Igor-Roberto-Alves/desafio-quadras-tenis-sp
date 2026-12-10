@@ -1,0 +1,21 @@
+{"ts": "2026-12-09T11:14:22", "stage": "start", "step": "detect", "config": "configs/default.yaml", "run": "main", "seed": 20261205}
+{"ts": "2026-12-09T11:14:24", "stage": "detector", "weights": "yolo11s-obb.pt", "classes": 15}
+{"ts": "2026-12-09T11:15:51", "stage": "detect_progress", "done": 200, "of": 3334, "elapsed_s": 87.2, "s_per_tile": 0.436}
+{"ts": "2026-12-09T11:17:21", "stage": "detect_progress", "done": 400, "of": 3334, "elapsed_s": 177.3, "s_per_tile": 0.443}
+{"ts": "2026-12-09T11:19:00", "stage": "detect_progress", "done": 600, "of": 3334, "elapsed_s": 276.0, "s_per_tile": 0.46}
+{"ts": "2026-12-09T11:20:19", "stage": "detect_progress", "done": 800, "of": 3334, "elapsed_s": 354.5, "s_per_tile": 0.443}
+{"ts": "2026-12-09T11:21:43", "stage": "detect_progress", "done": 1000, "of": 3334, "elapsed_s": 439.1, "s_per_tile": 0.439}
+{"ts": "2026-12-09T11:23:28", "stage": "detect_progress", "done": 1200, "of": 3334, "elapsed_s": 544.1, "s_per_tile": 0.453}
+{"ts": "2026-12-09T11:24:51", "stage": "detect_progress", "done": 1400, "of": 3334, "elapsed_s": 626.9, "s_per_tile": 0.448}
+{"ts": "2026-12-09T11:26:10", "stage": "detect_progress", "done": 1600, "of": 3334, "elapsed_s": 705.7, "s_per_tile": 0.441}
+{"ts": "2026-12-09T11:27:29", "stage": "detect_progress", "done": 1800, "of": 3334, "elapsed_s": 785.0, "s_per_tile": 0.436}
+{"ts": "2026-12-09T11:28:47", "stage": "detect_progress", "done": 2000, "of": 3334, "elapsed_s": 862.5, "s_per_tile": 0.431}
+{"ts": "2026-12-09T11:29:58", "stage": "detect_progress", "done": 2200, "of": 3334, "elapsed_s": 934.1, "s_per_tile": 0.425}
+{"ts": "2026-12-09T11:31:10", "stage": "detect_progress", "done": 2400, "of": 3334, "elapsed_s": 1006.2, "s_per_tile": 0.419}
+{"ts": "2026-12-09T11:32:22", "stage": "detect_progress", "done": 2600, "of": 3334, "elapsed_s": 1077.6, "s_per_tile": 0.414}
+{"ts": "2026-12-09T11:33:33", "stage": "detect_progress", "done": 2800, "of": 3334, "elapsed_s": 1149.1, "s_per_tile": 0.41}
+{"ts": "2026-12-09T11:34:45", "stage": "detect_progress", "done": 3000, "of": 3334, "elapsed_s": 1220.6, "s_per_tile": 0.407}
+{"ts": "2026-12-09T11:35:56", "stage": "detect_progress", "done": 3200, "of": 3334, "elapsed_s": 1292.2, "s_per_tile": 0.404}
+{"ts": "2026-12-09T11:36:47", "stage": "detect_progress", "done": 3334, "of": 3334, "elapsed_s": 1343.1, "s_per_tile": 0.403}
+{"ts": "2026-12-09T11:36:47", "stage": "detect_all", "seconds": 1343.08, "tiles": 3334}
+{"ts": "2026-12-09T11:36:47", "stage": "detections_raw", "n": 782}

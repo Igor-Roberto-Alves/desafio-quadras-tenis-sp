@@ -1,0 +1,28 @@
+mkdir -p outputs/census_conf005/interim
+cp outputs/census/interim/cells.gpkg outputs/census/interim/sample_phase2a.csv outputs/census/interim/detections_raw.csv outputs/census_conf005/interim/
+make postprocess verify estimate_census report CONFIG=configs/census_conf005.yaml
+make[1]: Entrando no diretório '.'
+uv run python -m quadras.cli --config configs/census_conf005.yaml postprocess  # 6  metros, centróide na célula, filtros, avaliação vs OSM
+[start] step=postprocess, config=configs/census_conf005.yaml, run=census, seed=20261205
+[min_score] min_score=0.05, kept=2073
+[postprocess] raw=2073, in_core=1239, in_city=2070, ok_geom=1599, kept=1091, kept_match_osm=434
+[eval_vs_osm] osm_polygons_in_A_sample=656, osm_polygons_hit_by_detection=423, recall_vs_osm=0.645
+uv run python -m quadras.cli --config configs/census_conf005.yaml verify       # 6b recorte ampliado: gradiente/planta das linhas + paleta de cor
+[start] step=verify, config=configs/census_conf005.yaml, run=census, seed=20261205
+[zoom_plan] total=1091, cached=941, todo=150, res_m=0.12
+[zoom_done] ok=150, fail=0, bytes=5508801, seconds=50.0
+[zoom_download] seconds=50.067, n=1091
+[verify_features] seconds=226.208, n=1091
+[verify] mode=filter, candidates=1091, passed=1025, rejected=66, osm_pos=395, osm_pos_rejected=5, y_pred_geom=1091, y_pred=1025, t_line=0.246, t_grad=0.242, t_pal=26.4, reason_linhas=995, reason_poliesportiva?=59, reason_geometria+cor=30, reason_sem_geometria=4, reason_vegetacao?=2, reason_cor_estranha=1
+uv run python -m quadras.cli --config configs/census_conf005.yaml estimate_census
+[start] step=estimate_census, config=configs/census_conf005.yaml, run=census, seed=20261205
+[estimate_census] estimate_difference=1131.1, ci95_difference_bootstrap=[971.8, 1305.9], ci95_difference_analytic=[970.0, 1292.1], estimate_expansion=1053.1, ci95_expansion_bootstrap=[838.8, 1294.7], detector_census_count=1025, cells=25142, osm_total_municipio=663, bootstrap_B=2000, weights=yolo11s-obb.pt, conf=0.05, cell_mae=0.14974619289340102, cell_bias_mean=0.04314720812182741, recall_count_weighted=0.7186762127225884, precision_count_weighted=0.7991609267817108, exact_cells_share=0.8756345177664975
+uv run python -m quadras.cli --config configs/census_conf005.yaml report       # 9  mapa + figuras
+.venv/lib/python3.12/site-packages/folium/raster_layers.py:129: UserWarning: CartoDB tiles now require an API key. Please provide one to continue using the tiles. You can request the key at https://carto.com/basemaps/apikey/.
+  tiles = tiles.build_url(fill_subdomain=False, scale_factor="{r}")  # type: ignore
+src/quadras/report.py:23: UserWarning: Geometry is in a geographic CRS. Results from 'centroid' are likely incorrect. Use 'GeoSeries.to_crs()' to re-project geometries to a projected CRS before this operation.
+
+  o["geometry"] = o.geometry.centroid
+[start] step=report, config=configs/census_conf005.yaml, run=census, seed=20261205
+[report] map=outputs/census_conf005/maps/quadras.html
+make[1]: Saindo do diretório '.'

@@ -20,6 +20,17 @@ método erra.
 [censo](#4-passar-o-detector-na-cidade-inteira) · [experimentos](#5-experimentos) · [a amostra](#a-amostra-auditada) ·
 [a conta](#como-o-número-é-calculado) · [limitações](#quanto-confiar-no-número)
 
+## O que está na entrega
+
+| Item pedido no desafio | Onde está |
+|---|---|
+| Código e configurações | `src/`, `configs/`, `tools/`, `tests/`, `Makefile` |
+| Checkpoints | [`models/yolo11s-obb.pt`](models) (usado no resultado, pré-treinado no DOTA) e `models/yolo11s-obb-sp.pt` (ajuste fino, testado e não adotado) |
+| Documentação técnica | este README e [`REPORT.md`](REPORT.md) |
+| Gráficos | `outputs/figures/`, `outputs/census/figures/`, curvas de treino em `outputs/experiments/finetune/train/` |
+| Logs | `outputs/logs/` e `outputs/*/logs/` (um por etapa); saída completa de execuções em [`outputs/evidence/`](outputs/evidence) |
+| Mapa e explorador | `outputs/census/maps/quadras.html`, `outputs/explorer/index.html` |
+
 Relatório técnico: [`REPORT.md`](REPORT.md). Regras de contagem: [`docs/definicoes.md`](docs/definicoes.md).
 
 ## A ideia

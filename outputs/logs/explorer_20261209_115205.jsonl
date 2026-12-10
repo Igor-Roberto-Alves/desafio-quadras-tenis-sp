@@ -1,0 +1,2 @@
+{"ts": "2026-12-09T11:52:05", "stage": "start", "step": "explorer", "config": "configs/default.yaml", "run": "main", "seed": 20261205}
+{"ts": "2026-12-09T11:52:08", "stage": "explorer", "html": "outputs/explorer/index.html"}

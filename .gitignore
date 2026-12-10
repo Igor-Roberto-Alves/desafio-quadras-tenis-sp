@@ -5,7 +5,8 @@ data/tiles/
 data/interim/
 models/*.pt
 *.pt
-outputs/logs/*.jsonl
+!models/yolo11s-obb.pt
+!models/yolo11s-obb-sp.pt
 # imagens baixadas ou geradas (o pipeline recria)
 data/zoom/
 data/embed/
@@ -13,7 +14,7 @@ data/finetune/images/
 data/labels/**/mosaicos/
 data/labels/pilot.bak_*/
 dist/
-outputs/**/train/
+outputs/**/train/weights/
 outputs/**/interim/*.gpkg
 outputs/**/interim/bootstrap.csv
 *.partial.csv
@@ -23,5 +24,6 @@ docs/*.pdf
 docs/*.typ
 *.log
 *.out
+!outputs/evidence/*.log
 data/finetune/dataset.yaml
 outputs/experiments/smoke_embed/

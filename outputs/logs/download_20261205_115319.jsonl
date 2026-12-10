@@ -1,0 +1,19 @@
+{"ts": "2026-12-05T11:53:19", "stage": "start", "step": "download", "config": "configs/default.yaml", "run": "main", "seed": 20261205}
+{"ts": "2026-12-05T11:53:20", "stage": "download_plan", "total": 3334, "cached": 60, "todo": 3274}
+{"ts": "2026-12-05T11:54:35", "stage": "download_progress", "done": 200, "of": 3274, "elapsed_s": 75.4}
+{"ts": "2026-12-05T11:55:42", "stage": "download_progress", "done": 400, "of": 3274, "elapsed_s": 142.7}
+{"ts": "2026-12-05T11:56:50", "stage": "download_progress", "done": 600, "of": 3274, "elapsed_s": 210.3}
+{"ts": "2026-12-05T11:58:04", "stage": "download_progress", "done": 800, "of": 3274, "elapsed_s": 284.4}
+{"ts": "2026-12-05T11:59:12", "stage": "download_progress", "done": 1000, "of": 3274, "elapsed_s": 352.3}
+{"ts": "2026-12-05T12:00:27", "stage": "download_progress", "done": 1200, "of": 3274, "elapsed_s": 427.7}
+{"ts": "2026-12-05T12:01:35", "stage": "download_progress", "done": 1400, "of": 3274, "elapsed_s": 495.5}
+{"ts": "2026-12-05T12:02:43", "stage": "download_progress", "done": 1600, "of": 3274, "elapsed_s": 563.7}
+{"ts": "2026-12-05T12:03:51", "stage": "download_progress", "done": 1800, "of": 3274, "elapsed_s": 631.1}
+{"ts": "2026-12-05T12:04:59", "stage": "download_progress", "done": 2000, "of": 3274, "elapsed_s": 699.7}
+{"ts": "2026-12-05T12:06:08", "stage": "download_progress", "done": 2200, "of": 3274, "elapsed_s": 768.5}
+{"ts": "2026-12-05T12:07:18", "stage": "download_progress", "done": 2400, "of": 3274, "elapsed_s": 838.3}
+{"ts": "2026-12-05T12:08:26", "stage": "download_progress", "done": 2600, "of": 3274, "elapsed_s": 906.4}
+{"ts": "2026-12-05T12:09:34", "stage": "download_progress", "done": 2800, "of": 3274, "elapsed_s": 973.9}
+{"ts": "2026-12-05T12:10:42", "stage": "download_progress", "done": 3000, "of": 3274, "elapsed_s": 1042.3}
+{"ts": "2026-12-05T12:11:50", "stage": "download_progress", "done": 3200, "of": 3274, "elapsed_s": 1110.1}
+{"ts": "2026-12-05T12:12:15", "stage": "download_done", "ok": 3274, "fail": 0, "bytes": 783041762, "cached": 60, "seconds": 1135.6}

@@ -1,0 +1,2 @@
+{"ts": "2026-12-09T11:43:10", "stage": "start", "step": "report", "config": "configs/default.yaml", "run": "main", "seed": 20261205}
+{"ts": "2026-12-09T11:43:13", "stage": "report", "map": "outputs/maps/quadras.html"}

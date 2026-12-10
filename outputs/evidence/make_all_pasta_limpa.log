@@ -1,0 +1,186 @@
+qua. 09 dez 2026 22:02:12 -03
+uv sync
+Using CPython 3.12.3 interpreter at: /usr/bin/python3.12
+Creating virtual environment at: .venv
+Resolved 83 packages in 5ms
+   Building quadras-tenis-sp @ file://.
+      Built quadras-tenis-sp @ file://.
+Prepared 1 package in 2.12s
+Installed 79 packages in 1.08s
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + branca==0.8.2
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + contourpy==1.4.0
+ + cycler==0.12.1
+ + filelock==4.3.3
+ + folium==1.0.0
+ + fonttools==4.69.1
+ + fsspec==2026.9.0
+ + geopandas==1.2.1
+ + h11==0.16.0
+ + hf-xet==1.8.2
+ + httpcore==1.0.9
+ + httpcore2==2.18.1
+ + httpx==0.29.0
+ + httpx2==2.18.1
+ + huggingface-hub==2.6.0
+ + idna==3.21
+ + iniconfig==2.3.1
+ + jinja2==3.1.6
+ + kernels==0.19.1
+ + kiwisolver==1.5.1
+ + lxml==6.2.1
+ + markdown-it-py==4.3.0
+ + markupsafe==3.0.4
+ + matplotlib==3.11.2
+ + mdurl==0.1.2
+ + mpmath==1.3.0
+ + networkx==3.7
+ + numpy==2.5.5
+ + nvidia-ml-py==13.615.71
+ + opencv-python==5.1.0.95
+ + owslib==0.36.0
+ + packaging==26.4
+ + pandas==3.1.2
+ + pillow==13.0.0
+ + pluggy==1.7.0
+ + polars==2.2.0
+ + polars-runtime-32==2.2.0
+ + psutil==7.2.2
+ + pyarrow==26.0.1
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pygments==2.21.0
+ + pyogrio==0.13.0
+ + pyparsing==3.3.3
+ + pyproj==3.8.0
+ + pytest==9.2.0
+ + python-dateutil==4.0.0
+ + pyyaml==6.0.4
+ + quadras-tenis-sp==0.1.0 (from file://.)
+ + regex==2026.12.8
+ + requests==2.34.2
+ + rich==15.0.0
+ + safetensors==0.8.0
+ + setuptools==84.2.1
+ + shapely==2.2.0
+ + shellingham==1.5.4
+ + sympy==1.14.0
+ + tokenizers==0.23.3
+ + tomlkit==0.15.3
+ + torch==2.15.0+cpu
+ + torchvision==0.29.2+cpu
+ + tqdm==4.70.1
+ + transformers==5.27.0
+ + truststore==0.10.5
+ + typer==0.29.3
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + ultralytics==8.4.227
+ + ultralytics-platform==0.1.135
+ + ultralytics-thop==2.2.5
+ + urllib3==2.8.0
+ + xyzservices==2026.9.1
+mkdir -p models && cd models && uv run python -c "from ultralytics import YOLO; YOLO('yolo11s-obb.pt')"
+
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s-obb.pt to 'yolo11s-obb.pt': 4% ╸─────────── 895.5KB/19.0MB 8.4MB/s 0.1s<2.1s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s-obb.pt to 'yolo11s-obb.pt': 29% ━━━╸──────── 5.7/19.0MB 47.9MB/s 0.2s<0.3s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s-obb.pt to 'yolo11s-obb.pt': 57% ━━━━━━╸───── 10.9/19.0MB 52.0MB/s 0.3s<0.2s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s-obb.pt to 'yolo11s-obb.pt': 92% ━━━━━━━━━━━─ 17.7/19.0MB 63.9MB/s 0.4s<0.0s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s-obb.pt to 'yolo11s-obb.pt': 100% ━━━━━━━━━━━━ 19.0MB 43.9MB/s 0.4s
+uv run python -m quadras.cli --config configs/default.yaml osm          # 1  OSM (Overpass) + limite municipal (IBGE)
+[start] step=osm, config=configs/default.yaml, run=main, seed=20261205
+[boundary_ibge] seconds=1.899
+[boundary] area_km2=1521.2
+[overpass_query] seconds=144.645
+[osm_summary] total=663, polygons=656, points=7, covered_or_indoor_tag=1, covered_no=8, no_covered_tag=655, sport_tennis_only=640, sport_multi=23, median_area_m2=464.59642716376004
+uv run python -m quadras.cli --config configs/default.yaml grid         # 2  células 250 m + estratos A/B/C
+[start] step=grid, config=configs/default.yaml, run=main, seed=20261205
+[make_cells] seconds=9.065
+[grid] cells=25142, N_A=334, N_B=5945, N_C=18863, osm_A=663, osm_B=0, osm_C=0
+uv run python -m quadras.cli --config configs/default.yaml sample       # 2  fase 2a: células que recebem imagem
+[start] step=sample, config=configs/default.yaml, run=main, seed=20261205
+[sample_phase2a] n=3334, n_A=334, n_B=1500, n_C=1500
+uv run python -m quadras.cli --config configs/default.yaml download     # 3  ortofotos GeoSampa (cache + retomada)
+[start] step=download, config=configs/default.yaml, run=main, seed=20261205
+[download_plan] total=3334, cached=0, todo=3334
+[download_progress] done=200, of=3334, elapsed_s=77.3
+[download_progress] done=400, of=3334, elapsed_s=155.9
+[download_progress] done=600, of=3334, elapsed_s=232.1
+[download_progress] done=800, of=3334, elapsed_s=309.8
+[download_progress] done=1000, of=3334, elapsed_s=384.4
+[download_progress] done=1200, of=3334, elapsed_s=453.4
+[download_progress] done=1400, of=3334, elapsed_s=522.9
+[download_progress] done=1600, of=3334, elapsed_s=593.0
+[download_progress] done=1800, of=3334, elapsed_s=662.5
+[download_progress] done=2000, of=3334, elapsed_s=778.0
+[download_progress] done=2200, of=3334, elapsed_s=847.7
+[download_progress] done=2400, of=3334, elapsed_s=918.5
+[download_progress] done=2600, of=3334, elapsed_s=989.5
+[download_progress] done=2800, of=3334, elapsed_s=1058.3
+[download_progress] done=3000, of=3334, elapsed_s=1129.1
+[download_progress] done=3200, of=3334, elapsed_s=1200.4
+[download_done] ok=3334, fail=0, bytes=795890325, cached=0, seconds=1248.0
+uv run python -m quadras.cli --config configs/default.yaml detect       # 5  YOLO OBB zero-shot
+[start] step=detect, config=configs/default.yaml, run=main, seed=20261205
+[detector] weights=yolo11s-obb.pt, classes=15
+[detect_progress] done=200, of=3334, elapsed_s=508.9, s_per_tile=2.545
+[detect_progress] done=400, of=3334, elapsed_s=1041.2, s_per_tile=2.603
+[detect_progress] done=600, of=3334, elapsed_s=1940.3, s_per_tile=3.234
+[detect_progress] done=800, of=3334, elapsed_s=2404.8, s_per_tile=3.006
+[detect_progress] done=1000, of=3334, elapsed_s=3170.1, s_per_tile=3.17
+[detect_progress] done=1200, of=3334, elapsed_s=3918.9, s_per_tile=3.266
+[detect_progress] done=1400, of=3334, elapsed_s=4508.0, s_per_tile=3.22
+[detect_progress] done=1600, of=3334, elapsed_s=5071.7, s_per_tile=3.17
+[detect_progress] done=1800, of=3334, elapsed_s=5643.6, s_per_tile=3.135
+[detect_progress] done=2000, of=3334, elapsed_s=6149.8, s_per_tile=3.075
+[detect_progress] done=2200, of=3334, elapsed_s=6593.6, s_per_tile=2.997
+[detect_progress] done=2400, of=3334, elapsed_s=7025.3, s_per_tile=2.927
+[detect_progress] done=2600, of=3334, elapsed_s=7170.4, s_per_tile=2.758
+[detect_progress] done=2800, of=3334, elapsed_s=7251.4, s_per_tile=2.59
+[detect_progress] done=3000, of=3334, elapsed_s=7333.2, s_per_tile=2.444
+[detect_progress] done=3200, of=3334, elapsed_s=7415.4, s_per_tile=2.317
+[detect_progress] done=3334, of=3334, elapsed_s=7470.8, s_per_tile=2.241
+[detect_all] seconds=7470.829, tiles=3334
+[detections_raw] n=782
+uv run python -m quadras.cli --config configs/default.yaml postprocess  # 6  metros, centróide na célula, filtros, avaliação vs OSM
+[start] step=postprocess, config=configs/default.yaml, run=main, seed=20261205
+[postprocess] raw=782, in_core=549, in_city=782, ok_geom=722, kept=543, kept_match_osm=398
+[eval_vs_osm] osm_polygons_in_A_sample=656, osm_polygons_hit_by_detection=391, recall_vs_osm=0.596
+uv run python -m quadras.cli --config configs/default.yaml verify       # 6b recorte ampliado: gradiente/planta das linhas + paleta de cor
+[start] step=verify, config=configs/default.yaml, run=main, seed=20261205
+[zoom_plan] total=543, cached=0, todo=543, res_m=0.12
+[zoom_progress] done=200, of=543, elapsed_s=66.6
+[zoom_progress] done=400, of=543, elapsed_s=133.7
+[zoom_done] ok=543, fail=0, bytes=17940334, seconds=181.4
+[zoom_download] seconds=181.467, n=543
+[verify_features] seconds=59.378, n=543
+[verify] mode=filter, candidates=543, passed=523, rejected=20, osm_pos=362, osm_pos_rejected=5, y_pred_geom=543, y_pred=523, t_line=0.266, t_grad=0.255, t_pal=23.7, reason_linhas=507, reason_geometria+cor=16, reason_poliesportiva?=13, reason_sem_geometria=3, reason_cor_estranha=2, reason_vegetacao?=2
+uv run python -m quadras.cli --config configs/default.yaml audit        # 7  fase 2b: mosaicos + planilha de rótulos
+[start] step=audit, config=configs/default.yaml, run=main, seed=20261205
+[audit] cells=154, mosaics=39, labels=data/labels/main/labels.csv
+uv run python -m quadras.cli --config configs/default.yaml estimate     # 8  estimadores + IC (exige rótulos preenchidos)
+[start] step=estimate, config=configs/default.yaml, run=main, seed=20261205
+[estimate] estimate_difference=1343.5, ci95_difference_bootstrap=[843.7, 2198.9], ci95_difference_analytic=[np.float64(587.9), np.float64(2099.1)], estimate_expansion=1330.1, ci95_expansion_bootstrap=[786.9, 2215.0], detector_raw_expanded=797.2, ci95_raw_bootstrap=[684.9, 916.8], osm_total_municipio=663, bootstrap_B=2000, precision_unweighted=0.8780487804878049, recall_unweighted=0.6835443037974683, precision_weighted=0.8576985076459206, recall_weighted=0.5054165270905715, audited_cells=154, audited_true_courts=158, audited_pred=123, audited_tp=108, cell_mae=0.3961038961038961, cell_bias_mean=0.22727272727272727, recall_count_weighted=0.5146208639878639, precision_count_weighted=0.8733183886698414, exact_cells_share=0.6948051948051948, same_model_as_labels=True
+uv run python -m quadras.cli --config configs/default.yaml report       # 9  mapa + figuras
+./.venv/lib/python3.12/site-packages/folium/raster_layers.py:129: UserWarning: CartoDB tiles now require an API key. Please provide one to continue using the tiles. You can request the key at https://carto.com/basemaps/apikey/.
+  tiles = tiles.build_url(fill_subdomain=False, scale_factor="{r}")  # type: ignore
+./src/quadras/report.py:23: UserWarning: Geometry is in a geographic CRS. Results from 'centroid' are likely incorrect. Use 'GeoSeries.to_crs()' to re-project geometries to a projected CRS before this operation.
+
+  o["geometry"] = o.geometry.centroid
+[start] step=report, config=configs/default.yaml, run=main, seed=20261205
+[report] map=outputs/maps/quadras.html
+uv run python -m quadras.cli --config configs/default.yaml explorer     # 10 HTML interativo: pipeline + três etapas com exemplos
+[start] step=explorer, config=configs/default.yaml, run=main, seed=20261205
+[explorer] html=outputs/explorer/index.html
+
+real	158m35,435s
+user	254m11,697s
+sys	17m36,833s
+EXIT=0
+qui. 10 dez 2026 00:40:47 -03
