@@ -1,0 +1,3 @@
+{"ts": "2026-12-10T07:05:24", "stage": "start", "step": "download", "config": "configs/census.yaml", "run": "census", "seed": 20261205}
+{"ts": "2026-12-10T07:05:24", "stage": "download_plan", "total": 25142, "cached": 25142, "todo": 0}
+{"ts": "2026-12-10T07:05:24", "stage": "download_done", "ok": 0, "fail": 0, "bytes": 0, "cached": 25142, "seconds": 0.0}

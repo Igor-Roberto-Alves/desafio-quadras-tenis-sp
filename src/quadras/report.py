@@ -62,6 +62,8 @@ def figures(det_all, osm_metric, boot, pe, out_dir) -> None:
     if boot is not None and len(boot):
         fig, ax = plt.subplots(figsize=(6, 3.5))
         for k, lab in (("dif", "diferença"), ("exp", "expansão"), ("raw", "detector bruto")):
+            if k not in boot or pe.get(k) is None:      # o censo não tem a série "bruto expandido"
+                continue
             ax.hist(boot[k], bins=50, alpha=0.5, label=lab)
             ax.axvline(pe[k], color="k", lw=0.6)
         ax.set_xlabel("total estimado de quadras descobertas"); ax.legend()

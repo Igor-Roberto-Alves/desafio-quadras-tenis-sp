@@ -8,11 +8,10 @@ Estima o número de quadras de tênis **descobertas** no **município** de São 
 OpenStreetMap, imagens aéreas, um detector de caixas orientadas e **auditoria por amostragem estratificada**.
 O resultado é um número com **intervalo de confiança**, um mapa auditável de cada quadra e as métricas de erro do detector.
 
-**Resultado (ortofoto 2020): ≈ 1.040 quadras de tênis descobertas, IC 95% [859, 1.246].**
-O OpenStreetMap tem 663 (incluindo algumas cobertas). O detector sem correção, expandido para a cidade, conta 798:
-ele inventa pouco (precisão 0,86), mas perde cerca de um terço das quadras (revocação ponderada 0,66), e a auditoria
-manual de 394 células corrige isso. Os rótulos foram feitos por IA e ainda não têm conferência humana.
-Método, números e limitações em [`REPORT.md`](REPORT.md).
+**Resultado (ortofoto 2020): ≈ 1.030 quadras de tênis descobertas, IC 95% [884, 1.213].**
+O detector passou no município inteiro e contou 808. Ele inventa pouco (precisão 0,85), mas perde cerca de um terço das
+quadras (revocação 0,67), e a auditoria manual de 394 células corrige isso. O OpenStreetMap tem 663 (incluindo algumas
+cobertas). Os rótulos foram feitos por IA e ainda não têm conferência humana. Método, números e limitações em [`REPORT.md`](REPORT.md).
 
 ## Architecture
 ```
@@ -75,12 +74,12 @@ O treino em CPU (`make finetune-train`) cabe em ~5 épocas em 3 h. Com GPU dá p
 
 | | Valor |
 |---|---|
-| Estimativa (diferença) | **1.039**, IC 95% [859, 1.246] |
-| Só auditoria (expansão) | 1.025 [792, 1.261] |
-| Detector bruto expandido | 798 [683, 919] |
+| **Estimativa (censo + auditoria)** | **1.031**, IC 95% [884, 1.213] |
+| Estimativa pela amostra (3.334 células) | 1.039, IC 95% [859, 1.246] |
+| Contagem do detector no município | 808 |
 | OSM | 663 |
-| Precisão / revocação do detector (ponderadas) | 0,86 / 0,66 |
-| Células auditadas | 394 (de 3.334 com imagem; 25.142 no município) |
+| Precisão / revocação do detector | 0,85 / 0,67 |
+| Células auditadas | 394 (de 25.142) |
 
 Limitações principais:
 - quadras sob árvores não aparecem na foto;
@@ -98,5 +97,5 @@ Limitações principais:
 - [x] Segunda rotulagem cega de 30 células (κ = 0,74) e adjudicação das 6 divergências
 - [x] Experimentos: limiar menor, DINOv2 e ajuste fino curto (REPORT, seção 8)
 - [x] Mapa, explorador interativo, `REPORT.md`
-- [ ] Censo do detector no município inteiro (em execução)
+- [x] Censo do detector nas 25.142 células (REPORT, seção 8.3)
 - [ ] Conferência humana dos rótulos

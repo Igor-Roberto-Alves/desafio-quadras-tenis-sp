@@ -1,0 +1,2 @@
+{"ts": "2026-12-10T07:05:23", "stage": "start", "step": "sample", "config": "configs/census.yaml", "run": "census", "seed": 20261205}
+{"ts": "2026-12-10T07:05:23", "stage": "sample_phase2a", "n": 25142, "n_A": 334, "n_B": 5945, "n_C": 18863}

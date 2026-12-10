@@ -1,0 +1,29 @@
+{
+  "estimate_difference": 1030.9,
+  "ci95_difference_bootstrap": [
+    883.7,
+    1212.9
+  ],
+  "ci95_difference_analytic": [
+    875.6,
+    1186.1
+  ],
+  "estimate_expansion": 1053.1,
+  "ci95_expansion_bootstrap": [
+    838.8,
+    1294.7
+  ],
+  "detector_census_count": 808,
+  "cells": 25142,
+  "osm_total_municipio": 663,
+  "detector_metrics": {
+    "cell_mae": 0.14974619289340102,
+    "cell_bias_mean": 0.08375634517766498,
+    "recall_count_weighted": 0.6733830893012009,
+    "precision_count_weighted": 0.8541261015316056,
+    "exact_cells_share": 0.883248730964467
+  },
+  "bootstrap_B": 2000,
+  "weights": "yolo11s-obb.pt",
+  "conf": 0.05
+}

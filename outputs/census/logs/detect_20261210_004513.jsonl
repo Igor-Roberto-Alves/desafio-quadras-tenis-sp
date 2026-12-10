@@ -1,0 +1,77 @@
+{"ts": "2026-12-10T00:45:13", "stage": "start", "step": "detect", "config": "configs/census.yaml", "run": "census", "seed": 20261205}
+{"ts": "2026-12-10T00:45:15", "stage": "detector", "weights": "yolo11s-obb.pt", "classes": 15}
+{"ts": "2026-12-10T00:45:15", "stage": "detect_resume", "done": 0, "todo": 25142}
+{"ts": "2026-12-10T00:46:28", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 72.8, "s_per_tile": 0.364}
+{"ts": "2026-12-10T00:47:43", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 148.5, "s_per_tile": 0.371}
+{"ts": "2026-12-10T00:48:21", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 185.8, "s_per_tile": 0.372}
+{"ts": "2026-12-10T00:48:21", "stage": "detect_checkpoint", "done": 500, "of": 25142}
+{"ts": "2026-12-10T00:49:35", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 74.3, "s_per_tile": 0.372}
+{"ts": "2026-12-10T00:50:49", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 148.9, "s_per_tile": 0.372}
+{"ts": "2026-12-10T00:51:27", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 186.5, "s_per_tile": 0.373}
+{"ts": "2026-12-10T00:51:27", "stage": "detect_checkpoint", "done": 1000, "of": 25142}
+{"ts": "2026-12-10T00:52:42", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 74.7, "s_per_tile": 0.373}
+{"ts": "2026-12-10T00:53:56", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 149.1, "s_per_tile": 0.373}
+{"ts": "2026-12-10T00:54:34", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 186.9, "s_per_tile": 0.374}
+{"ts": "2026-12-10T00:54:34", "stage": "detect_checkpoint", "done": 1500, "of": 25142}
+{"ts": "2026-12-10T00:55:49", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 75.0, "s_per_tile": 0.375}
+{"ts": "2026-12-10T00:57:03", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 149.3, "s_per_tile": 0.373}
+{"ts": "2026-12-10T00:57:41", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 187.0, "s_per_tile": 0.374}
+{"ts": "2026-12-10T00:57:41", "stage": "detect_checkpoint", "done": 2000, "of": 25142}
+{"ts": "2026-12-10T00:58:55", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 74.4, "s_per_tile": 0.372}
+{"ts": "2026-12-10T01:00:10", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 149.5, "s_per_tile": 0.374}
+{"ts": "2026-12-10T01:00:48", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 186.7, "s_per_tile": 0.373}
+{"ts": "2026-12-10T01:00:48", "stage": "detect_checkpoint", "done": 2500, "of": 25142}
+{"ts": "2026-12-10T01:02:02", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 74.4, "s_per_tile": 0.372}
+{"ts": "2026-12-10T01:03:17", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 149.7, "s_per_tile": 0.374}
+{"ts": "2026-12-10T01:03:54", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 186.4, "s_per_tile": 0.373}
+{"ts": "2026-12-10T01:03:54", "stage": "detect_checkpoint", "done": 3000, "of": 25142}
+{"ts": "2026-12-10T01:05:10", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 75.6, "s_per_tile": 0.378}
+{"ts": "2026-12-10T01:06:24", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 150.1, "s_per_tile": 0.375}
+{"ts": "2026-12-10T01:07:01", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 186.9, "s_per_tile": 0.374}
+{"ts": "2026-12-10T01:07:01", "stage": "detect_checkpoint", "done": 3500, "of": 25142}
+{"ts": "2026-12-10T01:08:16", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 74.8, "s_per_tile": 0.374}
+{"ts": "2026-12-10T01:09:30", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 149.4, "s_per_tile": 0.373}
+{"ts": "2026-12-10T01:10:08", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 187.4, "s_per_tile": 0.375}
+{"ts": "2026-12-10T01:10:08", "stage": "detect_checkpoint", "done": 4000, "of": 25142}
+{"ts": "2026-12-10T01:11:23", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 74.7, "s_per_tile": 0.374}
+{"ts": "2026-12-10T01:12:38", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 149.7, "s_per_tile": 0.374}
+{"ts": "2026-12-10T01:13:15", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 187.0, "s_per_tile": 0.374}
+{"ts": "2026-12-10T01:13:15", "stage": "detect_checkpoint", "done": 4500, "of": 25142}
+{"ts": "2026-12-10T01:14:30", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 74.6, "s_per_tile": 0.373}
+{"ts": "2026-12-10T01:15:45", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 149.9, "s_per_tile": 0.375}
+{"ts": "2026-12-10T01:16:23", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 187.5, "s_per_tile": 0.375}
+{"ts": "2026-12-10T01:16:23", "stage": "detect_checkpoint", "done": 5000, "of": 25142}
+{"ts": "2026-12-10T01:17:38", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 74.8, "s_per_tile": 0.374}
+{"ts": "2026-12-10T01:18:52", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 149.3, "s_per_tile": 0.373}
+{"ts": "2026-12-10T01:19:29", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 186.3, "s_per_tile": 0.373}
+{"ts": "2026-12-10T01:19:29", "stage": "detect_checkpoint", "done": 5500, "of": 25142}
+{"ts": "2026-12-10T01:20:45", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 75.4, "s_per_tile": 0.377}
+{"ts": "2026-12-10T01:21:59", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 149.6, "s_per_tile": 0.374}
+{"ts": "2026-12-10T01:22:36", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 187.2, "s_per_tile": 0.374}
+{"ts": "2026-12-10T01:22:36", "stage": "detect_checkpoint", "done": 6000, "of": 25142}
+{"ts": "2026-12-10T01:23:51", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 74.9, "s_per_tile": 0.375}
+{"ts": "2026-12-10T01:25:06", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 149.4, "s_per_tile": 0.373}
+{"ts": "2026-12-10T01:25:43", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 186.6, "s_per_tile": 0.373}
+{"ts": "2026-12-10T01:25:43", "stage": "detect_checkpoint", "done": 6500, "of": 25142}
+{"ts": "2026-12-10T01:26:58", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 74.6, "s_per_tile": 0.373}
+{"ts": "2026-12-10T01:28:12", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 149.2, "s_per_tile": 0.373}
+{"ts": "2026-12-10T01:28:49", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 186.3, "s_per_tile": 0.373}
+{"ts": "2026-12-10T01:28:49", "stage": "detect_checkpoint", "done": 7000, "of": 25142}
+{"ts": "2026-12-10T01:30:04", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 74.4, "s_per_tile": 0.372}
+{"ts": "2026-12-10T01:31:18", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 149.0, "s_per_tile": 0.372}
+{"ts": "2026-12-10T01:31:56", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 186.3, "s_per_tile": 0.373}
+{"ts": "2026-12-10T01:31:56", "stage": "detect_checkpoint", "done": 7500, "of": 25142}
+{"ts": "2026-12-10T01:33:10", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 74.8, "s_per_tile": 0.374}
+{"ts": "2026-12-10T01:34:25", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 149.0, "s_per_tile": 0.372}
+{"ts": "2026-12-10T01:35:02", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 186.4, "s_per_tile": 0.373}
+{"ts": "2026-12-10T01:35:02", "stage": "detect_checkpoint", "done": 8000, "of": 25142}
+{"ts": "2026-12-10T01:36:17", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 75.1, "s_per_tile": 0.375}
+{"ts": "2026-12-10T01:37:31", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 149.4, "s_per_tile": 0.374}
+{"ts": "2026-12-10T01:38:09", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 186.6, "s_per_tile": 0.373}
+{"ts": "2026-12-10T01:38:09", "stage": "detect_checkpoint", "done": 8500, "of": 25142}
+{"ts": "2026-12-10T01:39:23", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 74.8, "s_per_tile": 0.374}
+{"ts": "2026-12-10T01:40:38", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 149.7, "s_per_tile": 0.374}
+{"ts": "2026-12-10T01:41:15", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 186.7, "s_per_tile": 0.373}
+{"ts": "2026-12-10T01:41:15", "stage": "detect_checkpoint", "done": 9000, "of": 25142}
+{"ts": "2026-12-10T01:42:31", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 75.8, "s_per_tile": 0.379}
+{"ts": "2026-12-10T01:43:46", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 150.6, "s_per_tile": 0.377}

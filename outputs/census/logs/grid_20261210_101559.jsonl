@@ -1,0 +1,3 @@
+{"ts": "2026-12-10T10:15:59", "stage": "start", "step": "grid", "config": "configs/census.yaml", "run": "census", "seed": 20261205}
+{"ts": "2026-12-10T10:16:02", "stage": "make_cells", "seconds": 3.458}
+{"ts": "2026-12-10T10:16:03", "stage": "grid", "cells": 25142, "N_A": 334, "N_B": 5945, "N_C": 18863, "osm_A": 663, "osm_B": 0, "osm_C": 0}

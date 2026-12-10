@@ -1,0 +1,32 @@
+{"ts": "2026-12-10T07:05:25", "stage": "start", "step": "detect", "config": "configs/census.yaml", "run": "census", "seed": 20261205}
+{"ts": "2026-12-10T07:05:26", "stage": "detector", "weights": "yolo11s-obb.pt", "classes": 15}
+{"ts": "2026-12-10T07:05:26", "stage": "detect_resume", "done": 9000, "todo": 16142}
+{"ts": "2026-12-10T07:06:34", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 67.6, "s_per_tile": 0.338}
+{"ts": "2026-12-10T07:08:39", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 193.0, "s_per_tile": 0.482}
+{"ts": "2026-12-10T07:10:22", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 296.0, "s_per_tile": 0.592}
+{"ts": "2026-12-10T07:10:22", "stage": "detect_checkpoint", "done": 9500, "of": 25142}
+{"ts": "2026-12-10T07:14:39", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 256.8, "s_per_tile": 1.284}
+{"ts": "2026-12-10T07:19:03", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 520.8, "s_per_tile": 1.302}
+{"ts": "2026-12-10T07:22:07", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 704.8, "s_per_tile": 1.41}
+{"ts": "2026-12-10T07:22:07", "stage": "detect_checkpoint", "done": 10000, "of": 25142}
+{"ts": "2026-12-10T07:27:02", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 295.3, "s_per_tile": 1.476}
+{"ts": "2026-12-10T07:31:51", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 584.3, "s_per_tile": 1.461}
+{"ts": "2026-12-10T07:34:39", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 751.5, "s_per_tile": 1.503}
+{"ts": "2026-12-10T07:34:39", "stage": "detect_checkpoint", "done": 10500, "of": 25142}
+{"ts": "2026-12-10T07:38:40", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 241.9, "s_per_tile": 1.209}
+{"ts": "2026-12-10T07:42:31", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 472.5, "s_per_tile": 1.181}
+{"ts": "2026-12-10T07:44:29", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 590.2, "s_per_tile": 1.18}
+{"ts": "2026-12-10T07:44:29", "stage": "detect_checkpoint", "done": 11000, "of": 25142}
+{"ts": "2026-12-10T07:48:15", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 226.6, "s_per_tile": 1.133}
+{"ts": "2026-12-10T07:52:02", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 453.3, "s_per_tile": 1.133}
+{"ts": "2026-12-10T07:53:54", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 565.8, "s_per_tile": 1.132}
+{"ts": "2026-12-10T07:53:54", "stage": "detect_checkpoint", "done": 11500, "of": 25142}
+{"ts": "2026-12-10T07:57:42", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 227.6, "s_per_tile": 1.138}
+{"ts": "2026-12-10T08:01:26", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 451.5, "s_per_tile": 1.129}
+{"ts": "2026-12-10T08:03:20", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 565.4, "s_per_tile": 1.131}
+{"ts": "2026-12-10T08:03:20", "stage": "detect_checkpoint", "done": 12000, "of": 25142}
+{"ts": "2026-12-10T08:07:02", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 222.5, "s_per_tile": 1.113}
+{"ts": "2026-12-10T08:10:45", "stage": "detect_progress", "done": 400, "of": 500, "elapsed_s": 445.2, "s_per_tile": 1.113}
+{"ts": "2026-12-10T08:12:37", "stage": "detect_progress", "done": 500, "of": 500, "elapsed_s": 557.4, "s_per_tile": 1.115}
+{"ts": "2026-12-10T08:12:37", "stage": "detect_checkpoint", "done": 12500, "of": 25142}
+{"ts": "2026-12-10T10:14:58", "stage": "detect_progress", "done": 200, "of": 500, "elapsed_s": 178.5, "s_per_tile": 0.892}

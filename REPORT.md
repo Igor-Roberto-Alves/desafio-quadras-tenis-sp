@@ -7,24 +7,24 @@
 
 | | Valor |
 |---|---|
-| **Estimativa (estimador por diferença)** | **≈ 1.040 quadras** (1.039) |
-| **IC 95% (bootstrap em duas fases, B = 2.000)** | **[859, 1.246]** |
-| IC 95% analítico (aproximação normal) | [870, 1.209] |
-| Estimativa só com a auditoria (expansão estratificada) | 1.025 [792, 1.261] |
-| Contagem do detector expandida, sem correção | 798 [683, 919] |
+| **Estimativa (censo do detector + auditoria)** | **≈ 1.030 quadras** (1.031) |
+| **IC 95% (bootstrap, B = 2.000)** | **[884, 1.213]** |
+| IC 95% analítico (aproximação normal) | [876, 1.186] |
+| Mesma estimativa pela amostra de 3.334 células | 1.039 [859, 1.246] |
+| Contagem do detector no município, sem correção | 808 |
 | Quadras de tênis no OpenStreetMap (todas, com e sem cobertura) | 663 |
 | Células auditadas à mão | 394 |
 | Data de referência | voo da ortofoto GeoSampa 2020 |
 
 O "número exato" pedido não é observável: a foto tem data, sombras, árvores e casos de fronteira. A resposta é uma
 **estimativa com intervalo de confiança**, um **mapa auditável** de cada quadra detectada
-([outputs/maps/quadras.html](outputs/maps/quadras.html)) e a **medida do erro do detector** (seção 6).
+([outputs/census/maps/quadras.html](outputs/census/maps/quadras.html)) e a **medida do erro do detector** (seção 6).
 O intervalo mede o erro de sorteio. Não mede o erro de rotulagem (seção 9).
 
 Leitura rápida:
-- o OSM tem 663 quadras, contra cerca de 1.040 estimadas, e os 663 ainda incluem algumas cobertas;
-- o detector inventa pouco (precisão ≈ 0,87), mas perde cerca de um terço das quadras (revocação ponderada ≈ 0,66);
-- a auditoria corrige essa perda, e por isso a estimativa fica acima dos 798 do detector.
+- o OSM tem 663 quadras, contra cerca de 1.030 estimadas, e os 663 ainda incluem algumas cobertas;
+- o detector inventa pouco (precisão ≈ 0,85), mas perde cerca de um terço das quadras (revocação ≈ 0,67);
+- a auditoria corrige essa perda, e por isso a estimativa fica acima das 808 que o detector conta.
 
 ## 2. Definições
 
@@ -227,8 +227,22 @@ similaridade de embeddings. Detalhes em [RESULTS_conf_dino.md](outputs/experimen
 
 ### 8.3 Censo: detector no município inteiro
 
-<!-- CENSO -->
-*(Em execução: o detector zero-shot nas 25.142 células.)*
+O detector zero-shot (limiar 0,25, mesmos filtros) passou em **todas as 25.142 células** (`make census`), e a mesma
+auditoria de 394 células corrige o total. Aqui não há sorteio da fase 2a: ŷ é conhecido em toda a cidade e a única
+incerteza vem da correção. As 3.334 células da amostra mantêm o d do sorteio; nas demais, d é a detecção do censo
+(`data/labels/main/design_census.csv`).
+
+| Estrato | Células | Contado pelo detector | Correção | Estimativa |
+|---|---:|---:|---:|---:|
+| A | 334 | 446 | +133 | 579 |
+| B | 5.945 | 263 | +148 | 411 |
+| C | 18.863 | 99 | −58 | 41 |
+| **Total** | 25.142 | **808** | **+223** | **1.031** [884, 1.213] |
+
+- **A amostra previu bem o censo:** a contagem expandida era 798, e o censo contou 808.
+- **A estimativa quase não mudou** (1.039 para 1.031), e o IC ficou mais estreito (de 387 para 329 de largura).
+- **Ponto fraco:** a correção de C com detecção (−58) vem de só 4 células auditadas, extrapoladas para 77. Nas 18.786 células de C sem detecção, a auditoria viu 75 e não achou quadra.
+- Mapa de todas as detecções: [outputs/census/maps/quadras.html](outputs/census/maps/quadras.html).
 
 ## 9. Qualidade dos rótulos
 
