@@ -1,0 +1,7 @@
+# Experimento: conf 0.05 + re-pontuação DINOv2 (mode only: só embedding substitui o verificador)
+base: exp_conf005.yaml
+outputs: outputs/experiments/conf005_embed_only
+verify:
+  embed:
+    enabled: true
+    mode: only

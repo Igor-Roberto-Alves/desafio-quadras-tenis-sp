@@ -1,0 +1,6 @@
+{"ts": "2026-12-09T11:20:58", "stage": "start", "step": "verify", "config": "configs/pilot.yaml", "run": "pilot", "seed": 20261205}
+{"ts": "2026-12-09T11:20:58", "stage": "zoom_plan", "total": 107, "cached": 0, "todo": 107, "res_m": 0.12}
+{"ts": "2026-12-09T11:21:45", "stage": "zoom_done", "ok": 107, "fail": 0, "bytes": 3347142, "seconds": 46.7}
+{"ts": "2026-12-09T11:21:45", "stage": "zoom_download", "seconds": 46.686, "n": 107}
+{"ts": "2026-12-09T11:22:11", "stage": "verify_features", "seconds": 26.428, "n": 107}
+{"ts": "2026-12-09T11:22:12", "stage": "verify", "mode": "filter", "candidates": 107, "passed": 106, "rejected": 1, "osm_pos": 89, "osm_pos_rejected": 0, "y_pred_geom": 107, "y_pred": 106, "t_line": 0.377, "t_grad": 0.27, "t_pal": 19.2, "reason_linhas": 103, "reason_geometria+cor": 3, "reason_vegeta\u00e7\u00e3o?": 1}

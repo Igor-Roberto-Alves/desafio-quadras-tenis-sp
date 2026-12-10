@@ -1,0 +1,11 @@
+# Piloto: retângulo Pinheiros/Jardim Europa/Morumbi (muitas quadras OSM), amostras pequenas.
+base: default.yaml
+outputs: outputs/pilot
+run_name: pilot
+area:
+  bbox_metric: [325000, 7387000, 331000, 7393000]
+sampling:
+  n_per_stratum: {A: all, B: 60, C: 30}
+  audit: {with_detection: 10, without_detection: 10}
+estimation:
+  bootstrap: 300

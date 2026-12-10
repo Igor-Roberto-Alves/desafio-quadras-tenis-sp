@@ -1,0 +1,4 @@
+{"ts": "2026-12-10T10:15:59", "stage": "start", "step": "postprocess", "config": "configs/exp_finetune.yaml", "run": "main", "seed": 20261205}
+{"ts": "2026-12-10T10:15:59", "stage": "min_score", "min_score": 0.25, "kept": 1339}
+{"ts": "2026-12-10T10:16:00", "stage": "postprocess", "raw": 1339, "in_core": 963, "in_city": 1339, "ok_geom": 1048, "kept": 767, "kept_match_osm": 400}
+{"ts": "2026-12-10T10:16:00", "stage": "eval_vs_osm", "osm_polygons_in_A_sample": 656, "osm_polygons_hit_by_detection": 401, "recall_vs_osm": 0.611}

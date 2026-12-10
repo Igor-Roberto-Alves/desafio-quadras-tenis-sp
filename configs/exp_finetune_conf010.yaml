@@ -1,0 +1,5 @@
+# Variante do ajuste fino com score >= 0,10 (copia detections_raw.csv de outputs/experiments/finetune).
+base: exp_finetune.yaml
+outputs: outputs/experiments/finetune_conf010
+postprocess:
+  min_score: 0.10

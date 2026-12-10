@@ -1,0 +1,55 @@
+{
+  "images": 375,
+  "train": 318,
+  "val": 57,
+  "pos_images": 300,
+  "hard_bg_images": 4,
+  "easy_bg_images": 71,
+  "bg_frac": 0.2,
+  "labels_osm": 682,
+  "labels_pseudo": 33,
+  "pseudo_detections_selected": 29,
+  "ambiguous_detections_ignored": 36,
+  "rejected_candidates_non_audited": 14,
+  "images_with_masks": 121,
+  "audited_cells_excluded": 154,
+  "audited_in_dataset": 0,
+  "phase2a_tiles_available_non_audited": 3180,
+  "by_split_kind": {
+    "train/easy_bg": {
+      "images": 60,
+      "osm": 0,
+      "pseudo": 0
+    },
+    "train/hard_bg": {
+      "images": 3,
+      "osm": 0,
+      "pseudo": 0
+    },
+    "train/pos": {
+      "images": 255,
+      "osm": 583,
+      "pseudo": 25
+    },
+    "val/easy_bg": {
+      "images": 11,
+      "osm": 0,
+      "pseudo": 0
+    },
+    "val/hard_bg": {
+      "images": 1,
+      "osm": 0,
+      "pseudo": 0
+    },
+    "val/pos": {
+      "images": 45,
+      "osm": 99,
+      "pseudo": 8
+    }
+  },
+  "classes": "dota",
+  "class_id": 4,
+  "pseudo_min_line": 0.6,
+  "min_inside": 0.7,
+  "seed": 20261205
+}

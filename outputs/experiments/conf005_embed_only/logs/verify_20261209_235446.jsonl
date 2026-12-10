@@ -1,0 +1,12 @@
+{"ts": "2026-12-09T23:54:46", "stage": "start", "step": "verify", "config": "configs/exp_conf005_embed_only.yaml", "run": "main", "seed": 20261205}
+{"ts": "2026-12-09T23:54:46", "stage": "zoom_plan", "total": 627, "cached": 627, "todo": 0, "res_m": 0.12}
+{"ts": "2026-12-09T23:54:46", "stage": "zoom_done", "ok": 0, "fail": 0, "bytes": 0, "seconds": 0.0}
+{"ts": "2026-12-09T23:54:46", "stage": "zoom_download", "seconds": 0.035, "n": 627}
+{"ts": "2026-12-09T23:57:42", "stage": "verify_features", "seconds": 175.207, "n": 627}
+{"ts": "2026-12-09T23:58:19", "stage": "embed_progress", "done": 84, "of": 84, "s_per_crop": 0.2743}
+{"ts": "2026-12-09T23:58:19", "stage": "zoom_plan", "total": 600, "cached": 599, "todo": 1, "res_m": 0.12}
+{"ts": "2026-12-09T23:58:20", "stage": "zoom_done", "ok": 1, "fail": 0, "bytes": 32510, "seconds": 0.7}
+{"ts": "2026-12-09T23:58:21", "stage": "embed_progress", "done": 1, "of": 1, "s_per_crop": 0.4605}
+{"ts": "2026-12-09T23:58:22", "stage": "embed", "seconds": 39.994, "n": 627}
+{"ts": "2026-12-09T23:58:22", "stage": "embed_decision", "mode": "only", "threshold": 0.018565061092376788, "n_pos": 339, "n_neg": 615, "oof_auc_pos_vs_neg": 0.993457562894213, "oof_auc_pos_vs_random": 0.9988938053097345, "pos_kept_share": 0.967551622418879, "candidates_scored": 627, "candidates_no_chip": 0, "candidates_pass": 591, "seconds_candidates": 36.8, "audit_cells_excluded": 143, "verify_pass": 601, "embed_pass": 591, "kept": 591}
+{"ts": "2026-12-09T23:58:22", "stage": "verify", "mode": "filter", "candidates": 627, "passed": 601, "rejected": 26, "osm_pos": 394, "osm_pos_rejected": 5, "y_pred_geom": 627, "y_pred": 591, "t_line": 0.246, "t_grad": 0.242, "t_pal": 22.3, "reason_linhas": 582, "reason_poliesportiva?": 20, "reason_geometria+cor": 19, "reason_sem_geometria": 2, "reason_cor_estranha": 2, "reason_vegetacao?": 2}

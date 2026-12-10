@@ -1,0 +1,31 @@
+idx,cell_id,stratum,sheet,painel,n_tp,n_missed,uncertain,notes,labeler
+6,325000_7393750,A,f003.jpg,esquerda,0,1,1,blue court with green surround partly in building shadow; tennis service lines visible; no box,claude-blind
+19,331750_7391250,A,f009.jpg,direita,0,1,0,rooftop tennis court on tower (OSM); court at left edge is multi-sport,claude-blind
+23,333000_7386500,A,f011.jpg,direita,0,0,0,only futsal/multi-sport courts between towers; no tennis,claude-blind
+26,339000_7392750,A,f013.jpg,esquerda,0,0,0,OSM court is small multi-sport court in tower shadow; too small for tennis,claude-blind
+29,353250_7395250,A,f014.jpg,direita,0,0,0,OSM is covered gym; futsal court on school; no tennis,claude-blind
+31,320750_7387250,A,f015.jpg,direita,2,0,1,boxes 1-2 tennis; box 2 has faint yellow circle overlay but full tennis layout,claude-blind
+42,326750_7382750,A,f021.jpg,esquerda,2,0,1,boxes 1-2 clay tennis; box 3 and cyan neighbour multi-sport; third clay court centre ~1 m west of core edge (excluded),claude-blind
+52,332500_7399500,A,f026.jpg,esquerda,1,0,1,box 1 tennis in shadow; tennis court at bottom has centre ~1 m south of core edge (excluded); others multi-sport/futsal,claude-blind
+53,332750_7391250,A,f026.jpg,direita,1,0,0,box 1 tennis; second tennis court north of core,claude-blind
+56,334250_7390000,A,f028.jpg,esquerda,2,0,0,boxes 1 and 3 tennis; box 2 tennis lines plus futsal arcs (multi-sport); R and other blue courts multi-sport,claude-blind
+63,322500_7388000,B,f031.jpg,direita,0,0,0,residential and woods; no courts,claude-blind
+67,325500_7383500,B,f033.jpg,direita,0,0,0,one multi-sport court only,claude-blind
+73,328500_7386500,B,f036.jpg,direita,0,0,0,multi-sport court and small court under tree; no tennis,claude-blind
+77,330500_7394250,B,f038.jpg,direita,0,0,0,dense urban; no courts,claude-blind
+85,335750_7397750,B,f042.jpg,direita,0,0,0,painted playground court only,claude-blind
+89,355750_7400750,B,f044.jpg,direita,0,0,0,futsal court and covered courts; no tennis,claude-blind
+104,327750_7390000,B,f052.jpg,esquerda,1,0,0,box 1 tennis; small blue multi-sport court NE; another tennis court north of core,claude-blind
+106,328500_7395500,B,f053.jpg,esquerda,6,2,1,boxes 1-6 tennis (4 hard + 2 clay); missed blue tennis court at panel ~318;521 and deep-shadow court at ~264;483 (likely tennis); dark blue court at ~205;536 has futsal arcs (excluded),claude-blind
+107,332250_7399250,B,f053.jpg,direita,1,0,0,box 1 tennis; sand court and multi-sport court excluded,claude-blind
+108,332250_7399500,B,f054.jpg,esquerda,1,0,0,box 1 tennis in partial shadow; other courts futsal/multi-sport,claude-blind
+117,340750_7394500,B,f058.jpg,direita,1,0,0,box 1 tennis; box 2 and R multi-sport; shaded dark pitch is society football,claude-blind
+121,318750_7366750,C,f060.jpg,direita,0,0,0,fields; no courts,claude-blind
+122,319000_7360750,C,f061.jpg,esquerda,0,0,0,forest; no courts,claude-blind
+129,324750_7373000,C,f064.jpg,direita,0,0,0,house condo and forest; no courts,claude-blind
+140,339000_7409000,C,f070.jpg,esquerda,0,0,0,earthworks and industrial yard; no courts,claude-blind
+146,356750_7395750,C,f073.jpg,esquerda,0,0,0,dense housing; no courts,claude-blind
+150,323250_7377500,C,f075.jpg,esquerda,2,0,0,boxes 1-2 tennis (hard + clay); abandoned overgrown court NW not counted,claude-blind
+151,334750_7387750,C,f075.jpg,direita,0,0,0,box 1 tennis lines plus futsal goal arcs (multi-sport),claude-blind
+152,346500_7390250,C,f076.jpg,esquerda,0,0,0,box 1 is volleyball court (~9x18 m) with basketball hoop; other courts multi-sport/covered,claude-blind
+153,346750_7397000,C,f076.jpg,direita,0,0,1,box 1 is ~9x18 m volleyball-type layout; not tennis; lines faint,claude-blind

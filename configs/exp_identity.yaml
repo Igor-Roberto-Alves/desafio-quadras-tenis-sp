@@ -1,0 +1,5 @@
+# Checagem: comportamento padrão (embed desligado) reproduz byte a byte o run principal
+base: default.yaml
+outputs: outputs/experiments/identity_check
+imagery:
+  max_requests_per_sec: 2

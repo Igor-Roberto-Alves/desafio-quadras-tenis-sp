@@ -1,0 +1,13 @@
+# Experimento: YOLO11s-OBB ajustado em SP (src/quadras/finetune.py; as 154 células auditadas ficam
+# FORA do treino/validação). Um comando: make experiments-finetune (tools/exp_finetune.py).
+# O detect roda UMA vez aqui com conf 0,05; esta variante filtra score >= 0,25 no postprocess
+# (min_score). As outras variantes copiam o detections_raw.csv daqui.
+base: default.yaml
+outputs: outputs/experiments/finetune
+imagery:
+  max_requests_per_sec: 2
+detector:
+  weights: yolo11s-obb-sp.pt     # resolvido como models/yolo11s-obb-sp.pt
+  conf: 0.05
+postprocess:
+  min_score: 0.25

@@ -1,0 +1,7 @@
+# Experimento: conf 0.05 + re-pontuação DINOv2 (mode and: verificador E embedding)
+base: exp_conf005.yaml
+outputs: outputs/experiments/conf005_embed_and
+verify:
+  embed:
+    enabled: true
+    mode: and

@@ -1,0 +1,9 @@
+# Censo com a YOLO ajustada em GPU (Colab): 25.142 células, mesma auditoria e mesmo d do censo zero-shot.
+#   make census-finetune-gpu      (exige models/yolo11s-obb-sp-gpu.pt e data/labels/main/design_census.csv)
+base: census.yaml
+outputs: outputs/census_finetune_gpu
+detector:
+  weights: yolo11s-obb-sp-gpu.pt
+estimation:
+  census:
+    create_design: false

@@ -1,0 +1,5 @@
+{"ts": "2026-12-05T11:51:54", "stage": "start", "step": "detect", "config": "configs/pilot.yaml", "run": "pilot", "seed": 20261205}
+{"ts": "2026-12-05T11:51:56", "stage": "detector", "weights": "yolo11s-obb.pt", "classes": 15}
+{"ts": "2026-12-05T11:53:09", "stage": "detect_progress", "done": 117, "of": 117, "elapsed_s": 73.5, "s_per_tile": 0.628}
+{"ts": "2026-12-05T11:53:09", "stage": "detect_all", "seconds": 73.524, "tiles": 117}
+{"ts": "2026-12-05T11:53:09", "stage": "detections_raw", "n": 148}

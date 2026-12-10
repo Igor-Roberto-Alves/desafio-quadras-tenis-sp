@@ -1,0 +1,2 @@
+{"ts": "2026-12-05T11:50:46", "stage": "start", "step": "sample", "config": "configs/pilot.yaml", "run": "pilot", "seed": 20261205}
+{"ts": "2026-12-05T11:50:46", "stage": "sample_phase2a", "n": 117, "n_A": 42, "n_B": 60, "n_C": 15}

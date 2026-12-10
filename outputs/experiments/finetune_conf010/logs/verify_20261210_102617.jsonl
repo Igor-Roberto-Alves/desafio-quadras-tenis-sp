@@ -1,0 +1,8 @@
+{"ts": "2026-12-10T10:26:17", "stage": "start", "step": "verify", "config": "configs/exp_finetune_conf010.yaml", "run": "main", "seed": 20261205}
+{"ts": "2026-12-10T10:26:18", "stage": "zoom_plan", "total": 1183, "cached": 767, "todo": 416, "res_m": 0.12}
+{"ts": "2026-12-10T10:27:59", "stage": "zoom_progress", "done": 200, "of": 416, "elapsed_s": 100.8}
+{"ts": "2026-12-10T10:29:39", "stage": "zoom_progress", "done": 400, "of": 416, "elapsed_s": 200.8}
+{"ts": "2026-12-10T10:29:47", "stage": "zoom_done", "ok": 416, "fail": 0, "bytes": 14826666, "seconds": 208.8}
+{"ts": "2026-12-10T10:29:47", "stage": "zoom_download", "seconds": 208.918, "n": 1183}
+{"ts": "2026-12-10T10:35:31", "stage": "verify_features", "seconds": 343.895, "n": 1183}
+{"ts": "2026-12-10T10:35:31", "stage": "verify", "mode": "filter", "candidates": 1183, "passed": 1066, "rejected": 117, "osm_pos": 421, "osm_pos_rejected": 8, "y_pred_geom": 1183, "y_pred": 1066, "t_line": 0.206, "t_grad": 0.254, "t_pal": 23.5, "reason_linhas": 1017, "reason_poliesportiva?": 94, "reason_geometria+cor": 49, "reason_piscina?": 9, "reason_vegetacao?": 5, "reason_cor_estranha": 4, "reason_sem_geometria": 3, "reason_escuro/coberta?": 2}

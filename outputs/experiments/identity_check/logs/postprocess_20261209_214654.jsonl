@@ -1,0 +1,3 @@
+{"ts": "2026-12-09T21:46:54", "stage": "start", "step": "postprocess", "config": "configs/exp_identity.yaml", "run": "main", "seed": 20261205}
+{"ts": "2026-12-09T21:46:56", "stage": "postprocess", "raw": 782, "in_core": 549, "in_city": 782, "ok_geom": 722, "kept": 543, "kept_match_osm": 398}
+{"ts": "2026-12-09T21:46:58", "stage": "eval_vs_osm", "osm_polygons_in_A_sample": 656, "osm_polygons_hit_by_detection": 391, "recall_vs_osm": 0.596}

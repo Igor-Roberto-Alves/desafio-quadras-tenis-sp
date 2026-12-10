@@ -1,0 +1,155 @@
+cell_id,stratum,has_det,y_pred,n_tp,n_missed,y_true,uncertain,notes,labeler
+322000_7379250,A,0,0,0,0,0,0,OSM marca tenis mas e poliesportiva (garrafao de basquete),claude
+323250_7387000,A,0,0,0,1,1,0,quadra de tenis verde com saibro em volta perdida pelo detector; poligono OSM no sul e poliesportiva na sombra,claude
+323750_7393000,A,0,0,0,0,0,1,ponto OSM sob arvores; nenhuma quadra visivel,claude
+324000_7385000,A,0,0,0,1,1,0,quadra verde/saibro parcialmente sob arvores perdida pelo detector,claude
+324500_7388750,A,0,0,0,0,0,0,OSM aponta terreno de terra; ao lado so quadras poliesportivas azuis e society,claude
+324750_7396250,A,0,0,0,1,1,1,quadra azul escura com linhas de tenis entre predios (sombra); perdida,claude
+325000_7393750,A,0,0,0,1,1,1,quadra azul com borda verde parcialmente sob arvores e sombra de predio; perdida,claude
+325000_7394750,A,0,0,0,2,2,1,duas quadras de tenis (cinza desbotada e verde) entre casas; perdidas,claude
+325000_7395500,A,0,0,0,0,0,0,OSM marca tenis mas e poliesportiva (garrafao),claude
+325000_7398250,A,0,0,0,0,0,1,OSM e poliesportiva azul (futsal+basquete); retangulo verde abandonado sob arvores nao contado,claude
+325250_7393250,A,0,0,0,1,1,0,quadra de tenis verde entre casas com tela de sombreamento parcial; perdida,claude
+325750_7393750,A,0,0,0,1,1,1,quadra azul de tenis na borda sul do nucleo; perdida,claude
+326250_7381000,A,0,0,0,1,1,0,quadra verde/saibro meio na sombra de predio; perdida,claude
+326250_7386750,A,0,0,0,0,0,0,ponto OSM sobre viaduto,claude
+326250_7392500,A,0,0,0,0,0,1,"revisao 2: retangulo de saibro sem linhas de tenis visiveis a 0,12 m/px; nao conta pela definicao",claude
+328500_7397500,A,0,0,0,0,0,1,quadras do clube ficam fora do nucleo; retangulo verde escuro no nucleo parece cobertura,claude
+329000_7396000,A,0,0,0,0,0,1,quadra verde com marcacao de society/futsal; poligono OSM na sombra sem quadra visivel,claude
+331250_7389500,A,0,0,0,2,2,0,duas quadras de saibro ao lado do campo de futebol; perdidas,claude
+331500_7385750,A,0,0,0,1,1,0,quadra azul com borda verde junto a avenida; perdida,claude
+331750_7391250,A,0,0,0,1,1,1,quadra azul de tenis na sombra de predio (OSM); outra quadra a oeste e poliesportiva,claude
+332750_7388750,A,0,0,0,1,1,0,quadra verde de tenis entre casas (OSM); quadra da escola e poliesportiva,claude
+332750_7392250,A,0,0,0,1,1,1,quadra azul na sombra (OSM); quadras azul/laranja e verde/vermelha sao poliesportivas,claude
+333000_7383250,A,0,0,0,1,1,1,poligono OSM parece quadra de saibro com linhas apagadas; quadra azul ao lado e futsal,claude
+333000_7386500,A,0,0,0,0,0,0,"adjudicado: quadras com marcas de futsal (poliesportivas), sem tenis",claude
+333750_7392000,A,0,0,0,0,0,0,OSM marca tenis mas quadras azul e verde sao poliesportivas,claude
+333750_7401250,A,0,0,0,1,1,1,quadra verde pequena entre predios no oeste (OSM); vermelha/verde central e poliesportiva,claude
+339000_7392750,A,0,0,0,0,0,1,adjudicado: quadra OSM pequena e poliesportiva na sombra de predio,claude
+342000_7394750,A,0,0,0,1,1,0,quadra de saibro com borda azul (OSM); quadra azul ao lado e poliesportiva,claude
+349000_7396250,A,0,0,0,1,1,1,quadra de saibro sob arvores na borda leste (OSM); quadra azul clara fica fora do nucleo,claude
+353250_7395250,A,0,0,0,0,0,0,OSM marca cobertura branca (quadra coberta),claude
+318250_7381500,A,1,1,1,0,1,0,deteccao 1 e quadra de tenis; demais do complexo sao poliesportivas,claude
+320750_7387250,A,1,2,2,0,2,0,duas quadras de tenis verde/saibro corretas,claude
+321500_7392250,A,1,1,1,0,1,1,deteccao 1 e quadra azul de tenis; possivel outra quadra na sombra ao norte nao contada,claude
+321500_7393250,A,1,1,1,0,1,0,deteccao 1 e quadra verde/saibro correta,claude
+322250_7378250,A,1,8,7,1,8,1,clube com 8 quadras (4 saibro em bloco + 2 saibro + 2 verdes); 5 caixas no bloco de 4 (1 duplicada); 1 quadra do bloco de 2 perdida,claude
+322750_7385250,A,1,2,2,1,3,1,duas quadras azuis corretas; quadra verde dentro de predio a noroeste parece de tenis e foi perdida,claude
+322750_7386750,A,1,3,3,0,3,1,revisao 2: 3 deteccoes corretas (duas na sombra); a laranja rejeitada tem circulo central = poliesportiva,claude
+324000_7398000,A,1,1,1,0,1,0,quadra azul de tenis correta; quadra vermelha ao lado e poliesportiva,claude
+324750_7394250,A,1,2,2,2,4,0,deteccoes 1-2 em bloco de 2 quadras de saibro; bloco de saibro acima (OSM) com 2 quadras perdidas,claude
+326000_7391250,A,1,1,1,1,2,0,deteccao 1 quadra sob arvores correta; quadra verde entre casas a leste perdida,claude
+326250_7384250,A,1,2,2,0,2,0,duas quadras azuis de tenis corretas,claude
+326750_7381250,A,1,2,2,0,2,0,duas quadras verde/saibro corretas; quadra ao sul e poliesportiva,claude
+326750_7382750,A,1,3,2,0,2,1,adjudicado: 2 saibro detectadas; bloco verde tem garrafoes/circulos de basquete (poliesportivo); 3a de saibro com centro fora do nucleo,claude
+327250_7391750,A,1,1,1,0,1,0,quadra verde escura de tenis correta,claude
+327750_7385500,A,1,3,3,2,5,0,"3 blocos de 2 quadras de saibro: bloco de cima 2/2, bloco do meio (OSM) 0/2, bloco oeste 1 (a outra fora do nucleo)",claude
+327750_7388500,A,1,4,4,0,4,0,3 quadras azuis e 1 de saibro corretas,claude
+328000_7389000,A,1,1,1,0,1,0,quadra azul correta; quadra amarela e futsal,claude
+328250_7397000,A,1,2,2,0,2,1,quadras azul e de saibro corretas na borda leste; outras 2 de saibro acima parecem fora do nucleo,claude
+329500_7392000,A,1,8,8,0,8,0,fileira de 8 quadras de saibro todas detectadas,claude
+330000_7394500,A,1,1,1,0,1,0,quadra verde/saibro ao lado do estadio correta,claude
+332000_7386250,A,1,3,3,3,6,0,bloco de 4 saibro com 3 detectadas + bloco de 2 saibro (OSM) perdido,claude
+332250_7402250,A,1,2,2,0,2,0,duas quadras azuis corretas,claude
+332500_7399500,A,1,1,1,0,1,1,deteccao 1 e quadra marrom na sombra (provavel tenis); quadras verdes ao sul ficam fora do nucleo,claude
+332750_7391250,A,1,1,1,0,1,0,quadra verde em faixa estreita correta; a de cima fica fora do nucleo,claude
+333500_7391000,A,1,1,1,0,1,0,quadra verde/cinza correta; quadras azuis e vermelha sao poliesportivas,claude
+334250_7389000,A,1,1,1,0,1,0,quadra de saibro em cima de garagem correta,claude
+334250_7390000,A,1,3,2,0,2,1,deteccoes 1 (azul na sombra) e 3 (verde/vermelha) corretas; 2 tem marcacao de futsal (poliesportiva); laranja rejeitada e quadras azuis tem circulo central,claude
+335000_7389750,A,1,3,3,0,3,1,3 quadras de saibro detectadas no topo; dificil saber se ha uma quarta no nucleo,claude
+337500_7396500,A,1,1,1,0,1,0,deteccao 1 quadra azul correta; a vizinha e a de saibro ficam fora do nucleo; demais sao futsal/poliesportivas,claude
+355000_7400500,A,1,2,1,0,1,1,deteccao 1 quadra azul sobre saibro correta; 2 e quadra ciano cercada que parece poliesportiva,claude
+317250_7380000,B,0,0,0,0,0,1,sem quadra de tenis clara; quadra verde ao norte fica fora do nucleo,claude
+321500_7378500,B,0,0,0,0,0,0,so quadra poliesportiva,claude
+321500_7380000,B,0,0,0,0,0,0,so campo de society,claude
+322500_7388000,B,0,0,0,0,0,0,sem quadras,claude
+323250_7407000,B,0,0,0,0,0,0,sem quadras,claude
+325000_7393500,B,0,0,0,0,0,0,rio e avenida,claude
+325250_7397750,B,0,0,0,0,0,0,sem quadras,claude
+325500_7383500,B,0,0,0,0,0,0,so quadra poliesportiva,claude
+326250_7368750,B,0,0,0,0,0,0,loteamento em obra,claude
+326500_7375500,B,0,0,0,0,0,0,sem quadras,claude
+326750_7396250,B,0,0,0,0,0,0,sem quadras,claude
+328250_7385750,B,0,0,0,2,2,0,duas quadras de tenis verdes com saibro em volta entre casas; perdidas,claude
+328250_7387750,B,0,0,0,0,0,0,sem quadras,claude
+328500_7386500,B,0,0,0,0,0,0,so quadra poliesportiva; quadra verde ao sul fora do nucleo,claude
+328500_7392000,B,0,0,0,0,0,0,quadra de saibro do OSM vizinho fica fora do nucleo (sul),claude
+329750_7391750,B,0,0,0,0,0,0,sem quadras,claude
+330000_7386000,B,0,0,0,0,0,0,quadra verde pequena de cobertura e laje de concreto; nenhuma de tenis,claude
+330500_7394250,B,0,0,0,0,0,0,sem quadras,claude
+330750_7390250,B,0,0,0,0,0,0,parque,claude
+331250_7402000,B,0,0,0,0,0,0,sem quadras,claude
+332500_7391500,B,0,0,0,0,0,0,cobertura verde sem linhas,claude
+333250_7404500,B,0,0,0,0,0,0,sem quadras no nucleo,claude
+333500_7385250,B,0,0,0,0,0,0,sem quadras,claude
+333500_7390000,B,0,0,0,0,0,1,revisao: retangulo verde escuro com borda rosa sem linhas de tenis visiveis (pode ser quadra apagada ou espelho d agua); sem marcacao nao conta pela definicao; quadra laranja/verde do condominio e poliesportiva,claude
+335750_7390500,B,0,0,0,0,0,0,sem quadras,claude
+335750_7397750,B,0,0,0,0,0,0,so quadra poliesportiva,claude
+337000_7408750,B,0,0,0,0,0,0,mata,claude
+341000_7393500,B,0,0,0,0,0,0,so quadras de basquete,claude
+352250_7392750,B,0,0,0,0,0,0,sem quadras,claude
+355750_7400750,B,0,0,0,0,0,0,sem quadras,claude
+322250_7386750,B,1,2,2,2,4,1,deteccoes 1 (sombra) e 2 corretas; perdidas quadra verde/saibro ao sul da 1 e quadra azul na sombra a oeste; quadra com circulo e poliesportiva,claude
+322250_7387000,B,1,2,1,0,1,1,deteccao 2 parece tenis com linhas extras; deteccao 1 e poliesportiva (circulo central e area de futsal),claude
+323000_7384750,B,1,1,1,1,2,0,deteccao 1 sob arvores correta; quadra verde de tenis no condominio a noroeste perdida; demais poliesportivas,claude
+323000_7385250,B,1,2,2,0,2,0,duas quadras azuis corretas (uma na sombra); quadra a sudoeste e poliesportiva,claude
+323000_7386000,B,1,1,1,0,1,1,revisao 2: deteccao 1 azul correta; a quadra verde na sombra a nordeste tem marcacao de futsal,claude
+323000_7388000,B,1,1,1,1,2,1,deteccao 1 verde correta; quadra de saibro ao lado perdida; verde/vermelha parece poliesportiva e verde escura grande parece society,claude
+323500_7388750,B,1,1,1,3,4,1,bloco de 4 quadras de saibro na esquina; so 1 detectada; quadra verde a noroeste e poliesportiva,claude
+324250_7386250,B,1,1,1,0,1,0,deteccao 1 verde/saibro correta; a de cima e poliesportiva,claude
+324250_7386500,B,1,1,1,3,4,0,deteccao 1 correta; 3 quadras verde/saibro perdidas ao longo da faixa (uma na sombra); uma com circulo e poliesportiva,claude
+325750_7387250,B,1,3,3,0,3,0,tres quadras verde/saibro corretas,claude
+326250_7388500,B,1,1,1,0,1,0,quadra verde de condominio correta,claude
+327250_7382500,B,1,1,0,0,0,1,deteccao 1 e poliesportiva com circulo central; demais do condominio tambem poliesportivas,claude
+327250_7388000,B,1,1,1,0,1,0,quadra verde correta,claude
+327500_7382750,B,1,1,1,0,1,1,deteccao 1 quadra escura na sombra com linhas fracas de tenis; quadra vermelha abaixo tem circulo,claude
+327750_7390000,B,1,1,1,0,1,0,quadra verde correta; poligono OSM no topo fora do nucleo,claude
+328500_7389000,B,1,2,2,0,2,0,duas quadras azuis corretas,claude
+328500_7395500,B,1,6,6,1,7,1,revisao 2: blocos de 4 e de 2 corretos; azul na sombra de predio e tenis (perdida); azul ao lado do saibro tem garrafao = poliesportiva,claude
+332250_7399250,B,1,1,1,0,1,0,quadra azul correta; quadra a oeste e poliesportiva,claude
+332250_7399500,B,1,1,1,0,1,0,quadra verde correta,claude
+333500_7403750,B,1,3,3,1,4,0,tres quadras azuis corretas; quadra de saibro ao sul perdida; quadras a leste poliesportivas,claude
+334000_7400750,B,1,2,0,0,0,1,deteccoes sobre terreno de terra com contornos de quadras abandonadas; nao jogaveis,claude
+334250_7403000,B,1,1,0,0,0,0,deteccao 1 e piscina (falso positivo que passou no verificador),claude
+335500_7386750,B,1,1,0,0,0,0,deteccao 1 sobre campo de terra; sem quadra de tenis,claude
+337250_7385500,B,1,2,2,0,2,0,quadra azul e quadra de saibro corretas; outra azul acima fica fora do nucleo,claude
+339500_7391000,B,1,1,1,0,1,0,quadra verde/saibro correta,claude
+340500_7394250,B,1,1,1,0,1,0,quadra de saibro correta,claude
+340500_7394750,B,1,3,2,1,3,1,deteccoes 2 e 3 corretas; deteccao 1 tem circulo central (poliesportiva); quadra azul/vermelha a leste perdida,claude
+340750_7394500,B,1,2,1,0,1,1,adjudicado: deteccao 1 tenis; deteccao 2 e quadra rejeitada sao poliesportivas,claude
+342250_7395250,B,1,1,1,1,2,0,bloco de 2 quadras de saibro com 1 detectada,claude
+349750_7391250,B,1,4,4,1,5,1,4 quadras de saibro com entorno verde corretas; quadra azul no bloco poliesportivo a oeste parece tenis,claude
+317250_7410000,C,0,0,0,0,0,0,mata,claude
+318750_7366750,C,0,0,0,0,0,0,campo aberto,claude
+319000_7360750,C,0,0,0,0,0,0,mata,claude
+320250_7344750,C,0,0,0,0,0,0,mata,claude
+321000_7366750,C,0,0,0,0,0,0,chacaras e mata; sem quadras visiveis,claude
+321250_7385250,C,0,0,0,0,0,0,sem quadras,claude
+322000_7376000,C,0,0,0,0,0,0,represa,claude
+322750_7401750,C,0,0,0,0,0,0,sem quadras,claude
+323000_7351250,C,0,0,0,0,0,0,mata e pasto,claude
+324750_7373000,C,0,0,0,0,0,0,condominio sem quadras,claude
+328250_7346750,C,0,0,0,0,0,0,vegetacao,claude
+328250_7374500,C,0,0,0,0,0,0,campo de futebol e quadra de concreto poliesportiva,claude
+328750_7359500,C,0,0,0,0,0,0,mata e sitio,claude
+330250_7362000,C,0,0,0,0,0,0,mata,claude
+330500_7401000,C,0,0,0,0,0,0,sem quadras,claude
+330750_7353250,C,0,0,0,0,0,0,mata,claude
+331750_7396500,C,0,0,0,0,0,0,sem quadras,claude
+332000_7366500,C,0,0,0,0,0,0,sitio e mata,claude
+332750_7404250,C,0,0,0,0,0,0,mata,claude
+338250_7409750,C,0,0,0,0,0,0,sem quadras,claude
+339000_7409000,C,0,0,0,0,0,0,terraplenagem e patio,claude
+344250_7389500,C,0,0,0,0,0,0,sem quadras no nucleo,claude
+347750_7399250,C,0,0,0,0,0,0,sem quadras,claude
+350500_7398250,C,0,0,0,0,0,0,campo de terra,claude
+351250_7395500,C,0,0,0,0,0,0,retangulo azul e lona/telhado; sem quadra,claude
+351750_7388000,C,0,0,0,0,0,0,so quadra poliesportiva,claude
+356750_7395750,C,0,0,0,0,0,0,sem quadras,claude
+358000_7401000,C,0,0,0,0,0,0,sem quadras,claude
+358000_7402500,C,0,0,0,0,0,1,celula quase toda fora da cobertura da ortofoto (branco),claude
+358750_7400000,C,0,0,0,0,0,0,so quadra poliesportiva na borda sul,claude
+323250_7377500,C,1,2,2,0,2,0,quadra escura e quadra de saibro em sitio; ambas de tenis,claude
+334750_7387750,C,1,1,0,0,0,1,adjudicado: linhas de tenis + arcos de futsal = poliesportiva (definicoes.md),claude
+346500_7390250,C,1,1,0,0,0,0,deteccao 1 e quadra de basquete (tabela visivel),claude
+346750_7397000,C,1,1,0,0,0,1,"adjudicado: ~9x18 m, layout de volei; nao e tenis",claude

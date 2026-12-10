@@ -1,0 +1,24 @@
+# Censo do detector: YOLO zero-shot (DOTA, sem ajuste fino) nas 25.142 células do município.
+# A auditoria (154 células, rótulos em data/labels/main) é a mesma da rodada principal.
+#   make census     (sample download detect postprocess verify estimate_census report)
+base: default.yaml
+outputs: outputs/census
+run_name: census
+
+sampling:
+  n_per_stratum: {A: all, B: all, C: all}
+
+detector:
+  conf: 0.05                     # uma passada serve a todos os limiares dos experimentos
+  checkpoint_every: 500          # grava a cada 500 tiles e retoma se cair
+
+postprocess:
+  min_score: 0.25                # rodada base = zero-shot a 0,25 (igual à rodada principal)
+
+estimation:
+  census:
+    audit_sample: outputs/interim/sample_phase2b.csv
+    audit_labels: data/labels/main/labels.csv
+    design_phase2a: data/labels/main/design_phase2a.csv
+    design_population: data/labels/main/design_census.csv   # d de todas as células (zero-shot, conf 0,25)
+    create_design: true            # só o censo zero-shot cria; outros detectores reutilizam

@@ -1,0 +1,4 @@
+{"ts": "2026-12-10T00:06:15", "stage": "start", "step": "postprocess", "config": "configs/exp_conf010_embed_and.yaml", "run": "main", "seed": 20261205}
+{"ts": "2026-12-10T00:06:15", "stage": "min_score", "min_score": 0.1, "kept": 900}
+{"ts": "2026-12-10T00:06:16", "stage": "postprocess", "raw": 900, "in_core": 616, "in_city": 900, "ok_geom": 803, "kept": 597, "kept_match_osm": 421}
+{"ts": "2026-12-10T00:06:17", "stage": "eval_vs_osm", "osm_polygons_in_A_sample": 656, "osm_polygons_hit_by_detection": 412, "recall_vs_osm": 0.628}

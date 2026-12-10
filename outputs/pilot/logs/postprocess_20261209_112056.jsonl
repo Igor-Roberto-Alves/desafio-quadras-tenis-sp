@@ -1,0 +1,3 @@
+{"ts": "2026-12-09T11:20:56", "stage": "start", "step": "postprocess", "config": "configs/pilot.yaml", "run": "pilot", "seed": 20261205}
+{"ts": "2026-12-09T11:20:57", "stage": "postprocess", "raw": 148, "in_core": 107, "in_city": 148, "ok_geom": 144, "kept": 107, "kept_match_osm": 89}
+{"ts": "2026-12-09T11:20:57", "stage": "eval_vs_osm", "osm_polygons_in_A_sample": 112, "osm_polygons_hit_by_detection": 89, "recall_vs_osm": 0.795}

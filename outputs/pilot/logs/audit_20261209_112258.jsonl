@@ -1,0 +1,2 @@
+{"ts": "2026-12-09T11:22:58", "stage": "start", "step": "audit", "config": "configs/pilot.yaml", "run": "pilot", "seed": 20261205}
+{"ts": "2026-12-09T11:23:06", "stage": "audit", "cells": 46, "mosaics": 12, "labels": "data/labels/pilot/labels.csv"}

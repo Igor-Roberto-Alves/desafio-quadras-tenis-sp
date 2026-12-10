@@ -1,0 +1,8 @@
+# Teste de fumaça do embedding sobre as candidatas do run principal (conf 0,25)
+base: exp_identity.yaml
+outputs: outputs/experiments/smoke_embed
+verify:
+  embed:
+    enabled: true
+    mode: flag
+    threads: 1

@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/tiles/
+data/interim/
+models/*.pt
+*.pt
+outputs/logs/*.jsonl
+# imagens baixadas ou geradas (o pipeline recria)
+data/zoom/
+data/embed/
+data/finetune/images/
+data/labels/**/mosaicos/
+data/labels/pilot.bak_*/
+dist/
+outputs/**/train/
+outputs/**/interim/*.gpkg
+outputs/**/interim/bootstrap.csv
+*.partial.csv
+*.cache
+# fora do repositório público: notas de preparação e logs com caminhos locais
+docs/*.pdf
+docs/*.typ
+*.log
+*.out
+data/finetune/dataset.yaml
+outputs/experiments/smoke_embed/

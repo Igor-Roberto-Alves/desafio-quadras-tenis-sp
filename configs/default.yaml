@@ -1,0 +1,68 @@
+# Decisões congeladas antes de rodar a estimativa. Ver docs/definicoes.md e REPORT.md.
+seed: 20261205
+crs_metric: "EPSG:31983"       # SIRGAS 2000 / UTM 23S (CRS nativo das ortofotos)
+crs_geo: "EPSG:4326"
+outputs: outputs
+run_name: main
+
+area:
+  name: "São Paulo"
+  ibge_code: 3550308
+  osm_admin_level: 8
+  boundary_file: data/raw/municipio_sp.geojson
+  bbox_metric: null            # [minx, miny, maxx, maxy] para piloto; null = município
+
+grid:
+  cell_m: 250                  # unidade de amostragem e de contagem (sem sobreposição)
+  margin_m: 25                 # borda extra do recorte (tile = 300 m) p/ não cortar quadras
+  near_osm_m: 1000             # estrato B: centro a <= 1 km de uma quadra OSM
+
+imagery:
+  source: geosampa_wms
+  wms_url: "https://raster.geosampa.prefeitura.sp.gov.br/geoserver/geoportal/wms"
+  layer: ORTO_RGB_2020         # ortofoto RGB 2020 da Prefeitura de SP
+  format: image/jpeg
+  px: 1024                     # 300 m / 1024 px = 0,29 m/px (próximo do DOTA)
+  workers: 3
+  max_requests_per_sec: 3
+  retries: 4
+  cache_dir: data/tiles
+
+sampling:                      # fase 2a: células que recebem imagem + detector
+  n_per_stratum: {A: all, B: 1500, C: 1500}
+  audit:                       # fase 2b: células auditadas (rótulo "verdade")
+    with_detection: 30         # por estrato
+    without_detection: 30
+
+detector:
+  weights: yolo11s-obb.pt      # pré-treinado no DOTA v1 (classe "tennis court")
+  class_name: "tennis court"
+  conf: 0.25
+  iou: 0.4
+  imgsz: 1024
+  batch: 8
+
+postprocess:
+  area_m2: {min: 130, max: 600}    # calibrado no piloto: detecções que casam com OSM têm p1=163, p99=378 m²
+  aspect: {min: 1.6, max: 4.0}     # p1=1.87, quadra oficial = 2.17
+
+verify:                        # 6b. dupla checagem num recorte ampliado (ver src/quadras/verify.py)
+  mode: filter                 # filter = rejeitada sai da contagem; flag = só anota
+  res_m: 0.12                  # resolução nativa da ortofoto 2020 (o tile do detector tem 0,29 m/px)
+  min_side_m: 60               # lado mínimo do recorte (quadra + entorno)
+  cache_dir: data/zoom
+  positive_iou: 0.3            # rótulo fraco: candidata com IoU >= 0,3 com polígono OSM
+  target_recall_osm: 0.97      # limiares mantêm 97% das positivas fracas (nunca usa a auditoria)
+  palette_k: 5                 # cores de referência (k-means nas positivas)
+  flags:
+    pool_min_s: 0.25           # ciano saturado = piscina?
+    veg_min_texture: 12        # verde com textura alta e pouco uniforme = gramado/árvore?
+    veg_max_uniformity: 0.7
+    dark_max_v: 0.12           # muito escuro = sombra/coberta?
+    min_white_frac: 0.003      # sem pixels de linha
+    circle_min: 5              # círculo central (Hough) -> poliesportiva; fixado olhando as 14
+                               # candidatas com círculo na cidade (12 poliesportivas), não a auditoria
+
+estimation:
+  bootstrap: 2000
+  alpha: 0.05

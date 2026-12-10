@@ -1,0 +1,6 @@
+{"ts": "2026-12-09T23:39:46", "stage": "start", "step": "verify", "config": "configs/exp_conf005.yaml", "run": "main", "seed": 20261205}
+{"ts": "2026-12-09T23:39:46", "stage": "zoom_plan", "total": 627, "cached": 543, "todo": 84, "res_m": 0.12}
+{"ts": "2026-12-09T23:40:28", "stage": "zoom_done", "ok": 84, "fail": 0, "bytes": 2804722, "seconds": 41.7}
+{"ts": "2026-12-09T23:40:28", "stage": "zoom_download", "seconds": 41.731, "n": 627}
+{"ts": "2026-12-09T23:43:36", "stage": "verify_features", "seconds": 187.655, "n": 627}
+{"ts": "2026-12-09T23:43:36", "stage": "verify", "mode": "filter", "candidates": 627, "passed": 601, "rejected": 26, "osm_pos": 394, "osm_pos_rejected": 5, "y_pred_geom": 627, "y_pred": 601, "t_line": 0.246, "t_grad": 0.242, "t_pal": 22.3, "reason_linhas": 582, "reason_poliesportiva?": 20, "reason_geometria+cor": 19, "reason_sem_geometria": 2, "reason_cor_estranha": 2, "reason_vegetacao?": 2}

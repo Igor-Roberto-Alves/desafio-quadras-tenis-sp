@@ -1,0 +1,10 @@
+# Experimento: YOLO11s-OBB ajustado em GPU no Colab (notebooks/finetune_colab.ipynb).
+# Avaliado na amostra principal (3.334 células) com os mesmos 154 rótulos e o desenho congelado.
+#   make experiments-finetune-gpu
+base: default.yaml
+outputs: outputs/experiments/finetune_gpu
+detector:
+  weights: yolo11s-obb-sp-gpu.pt   # models/yolo11s-obb-sp-gpu.pt (baixado do Colab)
+  conf: 0.05                       # detecta uma vez; o limiar efetivo é postprocess.min_score
+postprocess:
+  min_score: 0.25

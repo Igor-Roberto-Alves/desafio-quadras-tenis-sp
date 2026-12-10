@@ -1,0 +1,53 @@
+{
+  "threshold": 0.015846627950668452,
+  "n_pos": 331,
+  "n_neg": 614,
+  "negatives": {
+    "random": 600,
+    "candidates": 14
+  },
+  "oof_auc_pos_vs_neg": 0.9942234075007135,
+  "oof_auc_pos_vs_random": 0.9987462235649547,
+  "pos_kept_share": 0.9697885196374623,
+  "candidates_scored": 597,
+  "candidates_no_chip": 0,
+  "candidates_pass": 567,
+  "seconds_candidates": 0.0,
+  "timing_candidates": {
+    "computed": 0,
+    "cached": 597,
+    "s_per_crop_warp": 0.0,
+    "s_per_crop_model": 0.0
+  },
+  "timing_random": {
+    "computed": 0,
+    "cached": 600,
+    "s_per_crop_warp": 0.0,
+    "s_per_crop_model": 0.0
+  },
+  "audit_cells_excluded": 136,
+  "config": {
+    "mode": "only",
+    "model": "facebook/dinov2-small",
+    "source": "zoom",
+    "side_m": 40.0,
+    "px": 224,
+    "pool": "both",
+    "method": "knn",
+    "k": 5,
+    "logreg_l2": 0.01,
+    "folds": 5,
+    "positive_iou": 0.3,
+    "target_recall_osm": 0.97,
+    "negatives": {
+      "random": 600,
+      "random_min_dist_m": 60,
+      "rejected": true,
+      "lowscore_max": null,
+      "lowscore_min_dist_m": 150
+    },
+    "batch": 32,
+    "threads": 4,
+    "cache_dir": "data/embed"
+  }
+}

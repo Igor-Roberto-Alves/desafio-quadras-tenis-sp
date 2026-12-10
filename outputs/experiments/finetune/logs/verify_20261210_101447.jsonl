@@ -1,0 +1,2 @@
+{"ts": "2026-12-10T10:14:47", "stage": "start", "step": "verify", "config": "configs/exp_finetune.yaml", "run": "main", "seed": 20261205}
+{"ts": "2026-12-10T10:14:48", "stage": "zoom_plan", "total": 767, "cached": 4, "todo": 763, "res_m": 0.12}

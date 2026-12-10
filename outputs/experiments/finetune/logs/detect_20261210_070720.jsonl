@@ -1,0 +1,21 @@
+{"ts": "2026-12-10T07:07:20", "stage": "start", "step": "detect", "config": "configs/exp_finetune.yaml", "run": "main", "seed": 20261205}
+{"ts": "2026-12-10T07:07:23", "stage": "detector", "weights": "yolo11s-obb-sp.pt", "classes": 15}
+{"ts": "2026-12-10T07:11:02", "stage": "detect_progress", "done": 200, "of": 3334, "elapsed_s": 219.3, "s_per_tile": 1.096}
+{"ts": "2026-12-10T07:15:22", "stage": "detect_progress", "done": 400, "of": 3334, "elapsed_s": 479.6, "s_per_tile": 1.199}
+{"ts": "2026-12-10T07:19:53", "stage": "detect_progress", "done": 600, "of": 3334, "elapsed_s": 750.0, "s_per_tile": 1.25}
+{"ts": "2026-12-10T07:25:17", "stage": "detect_progress", "done": 800, "of": 3334, "elapsed_s": 1074.5, "s_per_tile": 1.343}
+{"ts": "2026-12-10T07:30:10", "stage": "detect_progress", "done": 1000, "of": 3334, "elapsed_s": 1367.0, "s_per_tile": 1.367}
+{"ts": "2026-12-10T07:35:17", "stage": "detect_progress", "done": 1200, "of": 3334, "elapsed_s": 1674.7, "s_per_tile": 1.396}
+{"ts": "2026-12-10T07:39:08", "stage": "detect_progress", "done": 1400, "of": 3334, "elapsed_s": 1905.7, "s_per_tile": 1.361}
+{"ts": "2026-12-10T07:42:58", "stage": "detect_progress", "done": 1600, "of": 3334, "elapsed_s": 2135.6, "s_per_tile": 1.335}
+{"ts": "2026-12-10T07:46:47", "stage": "detect_progress", "done": 1800, "of": 3334, "elapsed_s": 2364.7, "s_per_tile": 1.314}
+{"ts": "2026-12-10T07:50:31", "stage": "detect_progress", "done": 2000, "of": 3334, "elapsed_s": 2588.9, "s_per_tile": 1.294}
+{"ts": "2026-12-10T07:54:19", "stage": "detect_progress", "done": 2200, "of": 3334, "elapsed_s": 2816.5, "s_per_tile": 1.28}
+{"ts": "2026-12-10T07:58:10", "stage": "detect_progress", "done": 2400, "of": 3334, "elapsed_s": 3047.4, "s_per_tile": 1.27}
+{"ts": "2026-12-10T08:01:53", "stage": "detect_progress", "done": 2600, "of": 3334, "elapsed_s": 3270.3, "s_per_tile": 1.258}
+{"ts": "2026-12-10T08:05:39", "stage": "detect_progress", "done": 2800, "of": 3334, "elapsed_s": 3496.4, "s_per_tile": 1.249}
+{"ts": "2026-12-10T08:09:26", "stage": "detect_progress", "done": 3000, "of": 3334, "elapsed_s": 3723.3, "s_per_tile": 1.241}
+{"ts": "2026-12-10T10:12:47", "stage": "detect_progress", "done": 3200, "of": 3334, "elapsed_s": 3962.4, "s_per_tile": 1.238}
+{"ts": "2026-12-10T10:14:45", "stage": "detect_progress", "done": 3334, "of": 3334, "elapsed_s": 4079.6, "s_per_tile": 1.224}
+{"ts": "2026-12-10T10:14:45", "stage": "detect_all", "seconds": 4079.565, "tiles": 3334}
+{"ts": "2026-12-10T10:14:45", "stage": "detections_raw", "n": 3356}

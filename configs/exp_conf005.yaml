@@ -1,0 +1,11 @@
+# Experimento conf 0.05: o detector roda UMA vez com conf 0,05 (outputs/experiments/conf005);
+# cada variante copia esse detections_raw.csv e filtra score >= 0.05 no postprocess (min_score).
+# Filtrar depois equivale a detectar com conf=0.05: o NMS só suprime caixas de score menor.
+base: default.yaml
+outputs: outputs/experiments/conf005
+imagery:
+  max_requests_per_sec: 2
+detector:
+  conf: 0.05
+postprocess:
+  min_score: 0.05

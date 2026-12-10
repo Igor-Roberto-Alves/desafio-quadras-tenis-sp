@@ -1,0 +1,3 @@
+{"ts": "2026-12-05T11:50:56", "stage": "start", "step": "download", "config": "configs/pilot.yaml", "run": "pilot", "seed": 20261205}
+{"ts": "2026-12-05T11:50:56", "stage": "download_plan", "total": 117, "cached": 0, "todo": 117}
+{"ts": "2026-12-05T11:51:53", "stage": "download_done", "ok": 117, "fail": 0, "bytes": 25106262, "cached": 0, "seconds": 57.4}

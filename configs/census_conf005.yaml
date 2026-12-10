@@ -1,0 +1,9 @@
+# Censo zero-shot com limiar 0,05: reaproveita a detecção do censo (que já roda a conf 0,05) e só muda o filtro.
+#   make census-conf005   (exige o censo zero-shot)
+base: census.yaml
+outputs: outputs/census_conf005
+postprocess:
+  min_score: 0.05
+estimation:
+  census:
+    create_design: false

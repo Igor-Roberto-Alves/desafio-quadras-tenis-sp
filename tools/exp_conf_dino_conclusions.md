@@ -1,0 +1,7 @@
+## 4. Conclusões
+
+1. **Baixar o limiar troca precisão por pouca revocação.** De 0,25 para 0,05, a revocação ponderada por contagem sobe de 0,67 para 0,71 e a precisão cai de 0,87 para 0,82. O erro médio por célula quase não muda (0,150 contra 0,147). A YOLO zero-shot não chega a *propor* boa parte das quadras perdidas.
+2. **O IC não estreita.** A largura fica entre 387 e 436 em todas as variantes, e a menor é a da rodada principal (0,25). A incerteza vem sobretudo da correção nas células sem detecção do estrato B.
+3. **As estimativas são compatíveis entre si.** Vão de 1.023 a 1.093, todas dentro do IC umas das outras. Com o desenho congelado, a diferença entre elas é ruído amostral da correção.
+4. **O DINOv2 não acrescenta ao verificador geométrico.** Contra recortes aleatórios, separa quadras quase perfeitamente (AUC ≈ 0,99). Contra as candidatas difíceis (poliesportivas, quadras apagadas), que são o que um guarda precisa barrar, cai para AUC 0,60–0,80. Sozinho, tem precisão menor que o verificador de linhas e cor (0,79–0,80 contra 0,82–0,85 no mesmo limiar). Combinado ("and"), perde acertos sem ganho de precisão.
+5. **Recomendação:** manter o principal (zero-shot, 0,25, guardas de geometria e cor). Para ganhar revocação, é preciso um detector treinado em quadras de São Paulo (ajuste fino, REPORT seção 8). O DINO ficou implementado como guarda opcional (`verify.embed`), desligado por padrão.

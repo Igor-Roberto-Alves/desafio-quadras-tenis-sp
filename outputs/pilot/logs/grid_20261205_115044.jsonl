@@ -1,0 +1,3 @@
+{"ts": "2026-12-05T11:50:44", "stage": "start", "step": "grid", "config": "configs/pilot.yaml", "run": "pilot", "seed": 20261205}
+{"ts": "2026-12-05T11:50:45", "stage": "make_cells", "seconds": 0.286}
+{"ts": "2026-12-05T11:50:45", "stage": "grid", "cells": 576, "N_A": 42, "N_B": 519, "N_C": 15, "osm_A": 113, "osm_B": 0, "osm_C": 0}

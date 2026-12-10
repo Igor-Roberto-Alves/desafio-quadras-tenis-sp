@@ -1,0 +1,5 @@
+variant,model,conf,raw_detections,after_geometry,after_verify,y_pred_total,estimate_difference,ci95_low,ci95_high,ci_width,recall_count_weighted,precision_count_weighted,cell_mae,exact_cells_share,same_model_as_labels,osm_recall_A,estimate_mtime_after_labels
+zeroshot (run principal),zero-shot (DOTA),0.25,782,543,524,524,1039.4,859.3,1246.5,387.2,0.6678,0.8733,0.1497,0.8832,True,0.596,True
+zeroshot_conf010 (experimento conf),zero-shot (DOTA),0.1,900,597,572,572,1069.7,877.1,1283.8,406.7,0.6906,0.8258,0.1523,0.8756,False,0.628,True
+finetune,fine-tuned SP,0.25,1339,767,703,703,990.6,356.5,1465.3,1108.8,0.7768,0.5347,0.1878,0.8655,False,0.611,True
+finetune_conf010,fine-tuned SP,0.1,2284,1183,1066,1066,900.7,-44.8,1672.4,1717.2,0.8307,0.2943,0.3401,0.7741,False,0.662,True

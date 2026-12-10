@@ -1,0 +1,31 @@
+{
+  "estimate_difference": 990.6,
+  "ci95_difference_bootstrap": [
+    356.5,
+    1465.3
+  ],
+  "ci95_difference_analytic": [
+    450.0,
+    1531.2
+  ],
+  "estimate_expansion": 1025.0,
+  "ci95_expansion_bootstrap": [
+    792.1,
+    1261.0
+  ],
+  "detector_raw_expanded": 1454.8,
+  "ci95_raw_bootstrap": [
+    1280.9,
+    1655.0
+  ],
+  "osm_total_municipio": 663,
+  "detector_metrics": {
+    "cell_mae": 0.18781725888324874,
+    "cell_bias_mean": 0.005076142131979695,
+    "recall_count_weighted": 0.7767642656320328,
+    "precision_count_weighted": 0.5346582714752117,
+    "exact_cells_share": 0.8654822335025381,
+    "same_model_as_labels": false
+  },
+  "bootstrap_B": 2000
+}

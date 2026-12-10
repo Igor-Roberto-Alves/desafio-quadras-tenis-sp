@@ -1,0 +1,13 @@
+# Censo com a YOLO11s-OBB ajustada em SP (src/quadras/finetune.py; as 154 células auditadas ficaram FORA
+# do treino/validação). Exige models/yolo11s-obb-sp.pt (make experiments-finetune) e o censo zero-shot
+# (data/labels/main/design_census.csv). Rodar: make census-finetune
+base: census.yaml
+outputs: outputs/census_finetune
+detector:
+  weights: yolo11s-obb-sp.pt     # resolvido como models/yolo11s-obb-sp.pt
+  conf: 0.05                     # uma passada serve a qualquer limiar
+postprocess:
+  min_score: 0.25                # PROVISÓRIO: ver recomendação em outputs/experiments/RESULTS_finetune.md
+estimation:
+  census:
+    create_design: false         # reutiliza o desenho do censo zero-shot

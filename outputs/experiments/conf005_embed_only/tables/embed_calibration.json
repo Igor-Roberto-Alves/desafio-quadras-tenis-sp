@@ -1,0 +1,53 @@
+{
+  "threshold": 0.018565061092376788,
+  "n_pos": 339,
+  "n_neg": 615,
+  "negatives": {
+    "random": 600,
+    "candidates": 15
+  },
+  "oof_auc_pos_vs_neg": 0.993457562894213,
+  "oof_auc_pos_vs_random": 0.9988938053097345,
+  "pos_kept_share": 0.967551622418879,
+  "candidates_scored": 627,
+  "candidates_no_chip": 0,
+  "candidates_pass": 591,
+  "seconds_candidates": 36.8,
+  "timing_candidates": {
+    "computed": 84,
+    "cached": 543,
+    "s_per_crop_warp": 0.0052650960595721176,
+    "s_per_crop_model": 0.2689924828570968
+  },
+  "timing_random": {
+    "computed": 1,
+    "cached": 599,
+    "s_per_crop_warp": 0.01504547399963485,
+    "s_per_crop_model": 0.44550207699649036
+  },
+  "audit_cells_excluded": 143,
+  "config": {
+    "mode": "only",
+    "model": "facebook/dinov2-small",
+    "source": "zoom",
+    "side_m": 40.0,
+    "px": 224,
+    "pool": "both",
+    "method": "knn",
+    "k": 5,
+    "logreg_l2": 0.01,
+    "folds": 5,
+    "positive_iou": 0.3,
+    "target_recall_osm": 0.97,
+    "negatives": {
+      "random": 600,
+      "random_min_dist_m": 60,
+      "rejected": true,
+      "lowscore_max": null,
+      "lowscore_min_dist_m": 150
+    },
+    "batch": 32,
+    "threads": 4,
+    "cache_dir": "data/embed"
+  }
+}

@@ -1,0 +1,10 @@
+{"ts": "2026-12-09T23:59:09", "stage": "start", "step": "verify", "config": "configs/exp_conf005_embed_and.yaml", "run": "main", "seed": 20261205}
+{"ts": "2026-12-09T23:59:10", "stage": "zoom_plan", "total": 627, "cached": 627, "todo": 0, "res_m": 0.12}
+{"ts": "2026-12-09T23:59:10", "stage": "zoom_done", "ok": 0, "fail": 0, "bytes": 0, "seconds": 0.0}
+{"ts": "2026-12-09T23:59:10", "stage": "zoom_download", "seconds": 0.021, "n": 627}
+{"ts": "2026-12-10T00:01:52", "stage": "verify_features", "seconds": 162.031, "n": 627}
+{"ts": "2026-12-10T00:01:52", "stage": "zoom_plan", "total": 600, "cached": 600, "todo": 0, "res_m": 0.12}
+{"ts": "2026-12-10T00:01:52", "stage": "zoom_done", "ok": 0, "fail": 0, "bytes": 0, "seconds": 0.0}
+{"ts": "2026-12-10T00:01:54", "stage": "embed", "seconds": 1.62, "n": 627}
+{"ts": "2026-12-10T00:01:54", "stage": "embed_decision", "mode": "and", "threshold": 0.018565061092376788, "n_pos": 339, "n_neg": 615, "oof_auc_pos_vs_neg": 0.993457562894213, "oof_auc_pos_vs_random": 0.9988938053097345, "pos_kept_share": 0.967551622418879, "candidates_scored": 627, "candidates_no_chip": 0, "candidates_pass": 591, "seconds_candidates": 0.0, "audit_cells_excluded": 143, "verify_pass": 601, "embed_pass": 591, "kept": 568}
+{"ts": "2026-12-10T00:01:54", "stage": "verify", "mode": "filter", "candidates": 627, "passed": 601, "rejected": 26, "osm_pos": 394, "osm_pos_rejected": 5, "y_pred_geom": 627, "y_pred": 568, "t_line": 0.246, "t_grad": 0.242, "t_pal": 22.3, "reason_linhas": 582, "reason_poliesportiva?": 20, "reason_geometria+cor": 19, "reason_sem_geometria": 2, "reason_cor_estranha": 2, "reason_vegetacao?": 2}
